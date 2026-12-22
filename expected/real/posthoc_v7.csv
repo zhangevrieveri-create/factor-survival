@@ -1,0 +1,46 @@
+period,kappa,set,n_cells,kmin,bound,simes,holm
+post_pub,0.0,all,559,1,53,11,6
+post_pub,0.0,all,559,2,57,11,6
+post_pub,0.0,all,559,3,59,11,6
+post_pub,0.0,all,559,5,63,11,6
+post_pub,0.0,all,559,10,65,11,6
+post_pub,0.0,usa,144,1,0,0,0
+post_pub,0.0,usa,144,2,0,0,0
+post_pub,0.0,usa,144,3,0,0,0
+post_pub,0.0,usa,144,5,0,0,0
+post_pub,0.0,usa,144,10,0,0,0
+post_pub,0.0,non_usa,415,1,30,10,6
+post_pub,0.0,non_usa,415,2,32,10,6
+post_pub,0.0,non_usa,415,3,33,10,6
+post_pub,0.0,non_usa,415,5,34,10,6
+post_pub,0.0,non_usa,415,10,37,10,6
+post_pub,0.0,t_gt_3,44,1,24,11,6
+post_pub,0.0,t_gt_3,44,2,26,11,6
+post_pub,0.0,t_gt_3,44,3,27,11,6
+post_pub,0.0,t_gt_3,44,5,28,11,6
+post_pub,0.0,t_gt_3,44,10,28,11,6
+post_pub,0.0,t_gt_2,116,1,38,11,6
+post_pub,0.0,t_gt_2,116,2,41,11,6
+post_pub,0.0,t_gt_2,116,3,42,11,6
+post_pub,0.0,t_gt_2,116,5,43,11,6
+post_pub,0.0,t_gt_2,116,10,48,11,6
+post_pub,0.0,pub_2000_2009,272,1,4,3,3
+post_pub,0.0,pub_2000_2009,272,2,5,3,3
+post_pub,0.0,pub_2000_2009,272,3,5,3,3
+post_pub,0.0,pub_2000_2009,272,5,5,3,3
+post_pub,0.0,pub_2000_2009,272,10,5,3,3
+post_pub,0.0,Value|non_usa,50,1,2,2,2
+post_pub,0.0,Value|non_usa,50,2,1,2,2
+post_pub,0.0,Value|non_usa,50,3,1,2,2
+post_pub,0.0,Value|non_usa,50,5,0,2,2
+post_pub,0.0,Value|non_usa,50,10,0,2,2
+post_pub,0.0,Momentum|non_usa,22,1,1,1,1
+post_pub,0.0,Momentum|non_usa,22,2,0,1,1
+post_pub,0.0,Momentum|non_usa,22,3,1,1,1
+post_pub,0.0,Momentum|non_usa,22,5,1,1,1
+post_pub,0.0,Momentum|non_usa,22,10,0,1,1
+post_pub,0.0,Profit Growth|non_usa,30,1,1,1,1
+post_pub,0.0,Profit Growth|non_usa,30,2,0,1,1
+post_pub,0.0,Profit Growth|non_usa,30,3,0,1,1
+post_pub,0.0,Profit Growth|non_usa,30,5,0,1,1
+post_pub,0.0,Profit Growth|non_usa,30,10,0,1,1

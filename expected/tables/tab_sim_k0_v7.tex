@@ -1,0 +1,15 @@
+\begin{table}[t]\centering\small
+\caption{Error rates (\%) of FLOOR for different smallest ranks $k_0$, on the same replications. In the $t$-statistic design all three use thresholds calibrated from the known correlation; in the resampled design each replication recalibrates. The last row repeats the global null of the resampled design with a new seed (500 replications) that played no part in the choice of $k_0$. In the scenarios not shown (S1--S4, and S1 with resampled returns) the error rate is at most 5.4\% for all three choices. Monte Carlo standard errors are at most 1.4 points.}\label{tab:simk0}
+\begin{tabular}{@{}llrrr@{}}\toprule
+Design & Scenario & $k_0=1$ & $k_0=3$ & $k_0=5$ \\ \midrule
+$t$-statistics & S0 global null & 5.4 & 5.2 & 5.3 \\
+ & S5 one per factor & 2.7 & 2.3 & 2.3 \\
+ & S6 one per theme & 2.6 & 2.2 & 2.1 \\
+ & S7 mixed breadth & 2.3 & 1.9 & 1.1 \\
+\midrule
+Resampled & S0 global null & 11.4 & 11.0 & 9.2 \\
+ & S5 one per factor & 6.2 & 3.4 & 3.0 \\
+ & S6 one per theme & 5.6 & 3.4 & 2.6 \\
+\midrule
+Resampled, new seed & S0 global null & 11.4 & 10.2 & 9.6 \\
+\bottomrule\end{tabular}\end{table}

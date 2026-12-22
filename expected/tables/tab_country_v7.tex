@@ -1,0 +1,26 @@
+\begin{table}[t]\centering\small
+\caption{Bounds with cells defined by country. A cell is a factor in a country with at least 60 months of post-publication returns (7{,}196 cells, 56 countries, 144 factors). Panel A: lower bounds on the number of cells with a positive premium. Panel B: lower bounds on the number of factors with a positive premium in at least the stated number of countries; the Holm column counts factors with that many rejected cells. Panel C: the same bounds for CAPM alphas, measured against the market excess return of each country (Internet Appendix~\ref{app:alpha}). The FLOOR bounds of Panels A and B hold simultaneously at the 95\% level, as do those of Panel C. When country returns are resampled with all premia set to zero (400 replications), FLOOR reports a positive bound in 9.2\% of samples (Monte Carlo standard error 1.4), Holm's procedure certifies at least one cell in 11\% and Simes-based closed testing in 12\%.}\label{tab:country}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & Size & FLOOR & Simes & Holm \\ \midrule
+\multicolumn{5}{@{}l}{\textit{Panel A: Cells}} \\
+All cells & 7{,}196 & 667 & 1 & 1 \\
+Outside the U.S. & 7{,}052 & 601 & 1 & 1 \\
+United States & 144 & 0 & 0 & 0 \\
+100 largest $t$-statistics & 100 & 35 & 1 & 1 \\
+1{,}000 largest $t$-statistics & 1{,}000 & 217 & 1 & 1 \\
+All cells, premium above 0.05\% per month & 7{,}196 & 155 & 0 & 0 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Panel B: Factors with a positive premium in}} \\
+At least 1 country & 144 & 16 & $\cdot$ & 1 \\
+At least 2 countries & 144 & 13 & $\cdot$ & 0 \\
+At least 3 countries & 144 & 9 & $\cdot$ & 0 \\
+At least 5 countries & 144 & 3 & $\cdot$ & 0 \\
+At least 10 countries & 144 & 0 & $\cdot$ & 0 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Panel C: CAPM alphas}} \\
+All cells & 7{,}196 & 1{,}101 & 23 & 5 \\
+Outside the U.S. & 7{,}052 & 1{,}007 & 23 & 5 \\
+United States & 144 & 0 & 0 & 0 \\
+Factors, at least 2 countries & 144 & 23 & $\cdot$ & 1 \\
+Factors, at least 5 countries & 144 & 13 & $\cdot$ & 0 \\
+\bottomrule\end{tabular}\end{table}

@@ -1,0 +1,25 @@
+{
+ "reps": 1000,
+ "err": {
+  "floor_developed": 0.064,
+  "holm_developed": 0.055,
+  "simes_developed": 0.061,
+  "floor_emerging": 0.076,
+  "holm_emerging": 0.063,
+  "simes_emerging": 0.071,
+  "floor_frontier": 0.08,
+  "holm_frontier": 0.078,
+  "simes_frontier": 0.086
+ },
+ "mcse": {
+  "floor_developed": 0.007739767438366608,
+  "holm_developed": 0.00720936890441875,
+  "simes_developed": 0.0075682891065286355,
+  "floor_emerging": 0.008379976133617566,
+  "holm_emerging": 0.007683163410991596,
+  "simes_emerging": 0.008121514637061242,
+  "floor_frontier": 0.008579044235810887,
+  "holm_frontier": 0.008480330182251162,
+  "simes_frontier": 0.008865889690267977
+ }
+}

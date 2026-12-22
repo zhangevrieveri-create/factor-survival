@@ -1,0 +1,32 @@
+{
+ "info": {
+  "N": 559,
+  "n": 624,
+  "windows": "real windows (post-publication cells; median window 217 months)",
+  "AR": 0.0685,
+  "cross_section": "pairwise correlations of the real monthly returns (at least 36 common months; missing set to 0; projected to positive semi-definite and rescaled to a correlation matrix); mean pairwise correlation 0.031",
+  "distribution": "normal"
+ },
+ "reps": 200,
+ "B": 11000,
+ "ell": 12,
+ "tag": "realV5",
+ "rates": {
+  "V5": {
+   "Holm": 0.055,
+   "Simes": 0.055,
+   "BMEQ": 0.1,
+   "BMEL": 0.08
+  }
+ },
+ "mc_se": 0.015411035007422441,
+ "sec_per_rep": {
+  "V5": 5.647088286876678
+ },
+ "mean_frac_p_le_0p05": {
+  "V5": 0.05031305903398926
+ },
+ "mean_min_p": {
+  "V5": 0.00299308862999139
+ }
+}

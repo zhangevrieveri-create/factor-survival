@@ -1,0 +1,19 @@
+\begin{table}[t]\centering\small
+\caption{Error rates (\%) at nominal level 5\%. For Holm, Simes and FLOOR: the share of replications in which the bound for some set of cells exceeds its true count. The check covers every reported set and the set of cells without a premium, which is the least favourable set; for FLOOR, sets of factors are checked in the same way, jointly with the cells. For the theme layer: the share in which some theme is over-certified. For partial conjunction assuming independent regions: the false discovery rate of its list. Monte Carlo standard errors are at most 1.3 points for rates below 10\%, and at most 2.1 points overall.}\label{tab:simlevel}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+ & & \multicolumn{4}{c}{Bounds exceed the truth} & FDR \\ \cmidrule(lr){3-6}\cmidrule(lr){7-7}
+Design & Scenario & Holm & Simes & FLOOR & Themes & Independent \\ \midrule
+$t$-statistics & S0 global null & 4.5 & 4.7 & 5.3 & 4.6 & 3.2 \\
+ & S1 like the data & 1.5 & 1.7 & 0.4 & 0.0 & 1.4 \\
+ & S2 sparse strong & 2.3 & 2.5 & 2.8 & 0.1 & 8.0 \\
+ & S3 dense weak & 1.1 & 1.1 & 0.3 & 0.0 & 1.6 \\
+ & S4 with reversals & 1.3 & 1.5 & 0.3 & 0.0 & 1.0 \\
+ & S5 one per factor & 4.0 & 4.4 & 2.3 & 0.5 & 22.0 \\
+ & S6 one per theme & 2.9 & 3.3 & 2.1 & 4.6 & 17.3 \\
+ & S7 mixed breadth & 4.1 & 4.7 & 1.1 & 0.1 & 3.1 \\
+\midrule
+Resampled & S0 global null & 9.8 & 11.2 & 9.2 & 6.6 & 11.8 \\
+ & S1 like the data & 5.4 & 5.8 & 1.8 & 0.0 & 3.1 \\
+ & S5 one per factor & 8.6 & 9.6 & 3.0 & 1.0 & 30.6 \\
+ & S6 one per theme & 5.8 & 6.4 & 2.6 & 3.6 & 26.2 \\
+\bottomrule\end{tabular}\end{table}

@@ -1,0 +1,105 @@
+period,kappa,theme,n_units,L_mult,L_bonf,p_mult_r1,p_mult_r2,p_mult_r3,p_mult_r4
+post_pub,0.0,Accruals,4,0,0,0.0074,0.0131,0.028,0.1378
+post_pub,0.0,Debt Issuance,4,1,1,0.0003,0.2145,0.3301,0.2118
+post_pub,0.0,Investment,4,0,0,0.1373,0.1985,0.1971,0.4554
+post_pub,0.0,Low Leverage,4,0,0,0.9564,0.9823,0.9929,0.9518
+post_pub,0.0,Low Risk,4,0,0,0.1406,0.5318,0.5346,0.4702
+post_pub,0.0,Momentum,4,2,1,0.0006,0.003,0.014,0.0374
+post_pub,0.0,Profit Growth,4,3,2,0.0009,0.0014,0.0035,0.0079
+post_pub,0.0,Profitability,4,1,0,0.0021,0.0432,0.1624,0.4238
+post_pub,0.0,Quality,4,0,0,0.0249,0.0446,0.0751,0.0668
+post_pub,0.0,Seasonality,4,1,1,0.0001,0.0216,0.0503,0.034
+post_pub,0.0,Short-Term Reversal,4,0,0,0.3446,0.3343,0.2507,0.7402
+post_pub,0.0,Size,4,0,0,0.0205,0.3507,0.3248,0.7483
+post_pub,0.0,Value,4,2,1,0.0013,0.0032,0.0064,0.0648
+post_pub,0.0005,Accruals,4,0,0,0.0153,0.0931,0.0911,0.2297
+post_pub,0.0005,Debt Issuance,4,0,0,0.0092,0.6464,0.5587,0.5665
+post_pub,0.0005,Investment,4,0,0,0.3188,0.3955,0.3364,0.583
+post_pub,0.0005,Low Leverage,4,0,0,0.9924,0.9933,0.9991,0.9811
+post_pub,0.0005,Low Risk,4,0,0,0.3414,0.7047,0.6561,0.5909
+post_pub,0.0005,Momentum,4,1,0,0.0028,0.0055,0.034,0.0675
+post_pub,0.0005,Profit Growth,4,1,0,0.0032,0.0143,0.0706,0.0608
+post_pub,0.0005,Profitability,4,0,0,0.0232,0.1252,0.2552,0.564
+post_pub,0.0005,Quality,4,0,0,0.1113,0.1583,0.2425,0.1366
+post_pub,0.0005,Seasonality,4,1,1,0.0002,0.3425,0.2746,0.2832
+post_pub,0.0005,Short-Term Reversal,4,0,0,0.5441,0.53,0.5004,0.8135
+post_pub,0.0005,Size,4,0,0,0.0501,0.5587,0.471,0.868
+post_pub,0.0005,Value,4,0,0,0.0047,0.0094,0.0165,0.1005
+post_pub,0.001,Accruals,4,0,0,0.0292,0.2077,0.4391,0.3496
+post_pub,0.001,Debt Issuance,4,0,0,0.2977,0.8017,0.9097,0.8959
+post_pub,0.001,Investment,4,0,0,0.5585,0.5741,0.529,0.7101
+post_pub,0.001,Low Leverage,4,0,0,0.9983,0.9988,1.0,0.9942
+post_pub,0.001,Low Risk,4,0,0,0.5971,0.8403,0.7713,0.7052
+post_pub,0.001,Momentum,4,0,0,0.009,0.0105,0.0722,0.1156
+post_pub,0.001,Profit Growth,4,0,0,0.0103,0.1945,0.4902,0.2904
+post_pub,0.001,Profitability,4,0,0,0.114,0.3012,0.3672,0.7217
+post_pub,0.001,Quality,4,0,0,0.3477,0.4047,0.4132,0.3422
+post_pub,0.001,Seasonality,4,1,0,0.0015,0.7933,0.8597,0.7318
+post_pub,0.001,Short-Term Reversal,4,0,0,0.7378,0.7185,0.7738,0.8714
+post_pub,0.001,Size,4,0,0,0.1135,0.6874,0.6688,0.9379
+post_pub,0.001,Value,4,0,0,0.0188,0.026,0.0379,0.1524
+post_pub,0.002,Accruals,4,0,0,0.1034,0.6546,0.8641,0.8988
+post_pub,0.002,Debt Issuance,4,0,0,0.9778,1.0,1.0,0.9997
+post_pub,0.002,Investment,4,0,0,0.8737,0.8986,0.8743,0.9112
+post_pub,0.002,Low Leverage,4,0,0,1.0,1.0,1.0,0.9998
+post_pub,0.002,Low Risk,4,0,0,0.9411,0.9583,0.9478,0.8845
+post_pub,0.002,Momentum,4,0,0,0.0377,0.0669,0.258,0.2695
+post_pub,0.002,Profit Growth,4,0,0,0.057,0.9954,0.9965,0.9835
+post_pub,0.002,Profitability,4,0,0,0.6941,0.7283,0.6514,0.9279
+post_pub,0.002,Quality,4,0,0,0.9047,0.8968,0.8376,0.8257
+post_pub,0.002,Seasonality,4,0,0,0.1942,0.9997,1.0,0.9993
+post_pub,0.002,Short-Term Reversal,4,0,0,0.9588,0.947,0.9884,0.9497
+post_pub,0.002,Size,4,0,0,0.3781,0.8728,0.9358,0.9913
+post_pub,0.002,Value,4,0,0,0.1584,0.1458,0.1697,0.2875
+post_sample,0.0,Accruals,4,0,0,0.0082,0.0078,0.0336,0.0435
+post_sample,0.0,Debt Issuance,4,1,1,0.0002,0.014,0.205,0.2212
+post_sample,0.0,Investment,4,0,0,0.1689,0.2027,0.2994,0.4599
+post_sample,0.0,Low Leverage,4,0,0,0.9338,0.9266,0.8964,0.9136
+post_sample,0.0,Low Risk,4,0,0,0.0768,0.4176,0.3828,0.3677
+post_sample,0.0,Momentum,4,1,0,0.0033,0.0053,0.0354,0.0494
+post_sample,0.0,Profit Growth,4,3,3,0.0001,0.0005,0.003,0.0827
+post_sample,0.0,Profitability,4,0,0,0.0113,0.0254,0.1144,0.3753
+post_sample,0.0,Quality,4,0,0,0.0119,0.0201,0.1426,0.0782
+post_sample,0.0,Seasonality,4,1,1,0.0001,0.4035,0.3134,0.2156
+post_sample,0.0,Short-Term Reversal,4,0,0,0.1322,0.1175,0.3768,0.6624
+post_sample,0.0,Size,4,0,0,0.0096,0.1896,0.3225,0.3164
+post_sample,0.0,Value,4,2,1,0.001,0.0035,0.0054,0.0667
+post_sample,0.0005,Accruals,4,0,0,0.0182,0.1348,0.126,0.0918
+post_sample,0.0005,Debt Issuance,4,1,0,0.003,0.1039,0.5605,0.4498
+post_sample,0.0005,Investment,4,0,0,0.4124,0.4692,0.4804,0.5938
+post_sample,0.0005,Low Leverage,4,0,0,0.9627,0.9731,0.9669,0.9625
+post_sample,0.0005,Low Risk,4,0,0,0.2199,0.5534,0.5519,0.4797
+post_sample,0.0005,Momentum,4,0,0,0.0083,0.008,0.0719,0.0904
+post_sample,0.0005,Profit Growth,4,2,2,0.0008,0.0014,0.0339,0.432
+post_sample,0.0005,Profitability,4,0,0,0.0713,0.1054,0.2096,0.5569
+post_sample,0.0005,Quality,4,0,0,0.0603,0.0951,0.2593,0.2205
+post_sample,0.0005,Seasonality,4,1,1,0.0002,0.8184,0.7349,0.6199
+post_sample,0.0005,Short-Term Reversal,4,0,0,0.2788,0.2465,0.7115,0.748
+post_sample,0.0005,Size,4,0,0,0.0243,0.3922,0.4414,0.4491
+post_sample,0.0005,Value,4,1,0,0.0028,0.0105,0.0157,0.1053
+post_sample,0.001,Accruals,4,0,0,0.0363,0.3118,0.3014,0.3902
+post_sample,0.001,Debt Issuance,4,0,0,0.1043,0.3729,0.7332,0.8399
+post_sample,0.001,Investment,4,0,0,0.6976,0.7417,0.6583,0.7231
+post_sample,0.001,Low Leverage,4,0,0,0.9784,0.9922,0.9935,0.989
+post_sample,0.001,Low Risk,4,0,0,0.4622,0.6911,0.7024,0.589
+post_sample,0.001,Momentum,4,0,0,0.0152,0.021,0.143,0.1473
+post_sample,0.001,Profit Growth,4,1,0,0.002,0.0144,0.2678,0.8651
+post_sample,0.001,Profitability,4,0,0,0.292,0.3244,0.352,0.7427
+post_sample,0.001,Quality,4,0,0,0.2389,0.3351,0.412,0.462
+post_sample,0.001,Seasonality,4,1,0,0.0021,0.9801,0.9538,0.9533
+post_sample,0.001,Short-Term Reversal,4,0,0,0.4895,0.4369,0.9363,0.8243
+post_sample,0.001,Size,4,0,0,0.0605,0.6281,0.566,0.595
+post_sample,0.001,Value,4,0,0,0.0125,0.0295,0.0363,0.1582
+post_sample,0.002,Accruals,4,0,0,0.1324,0.8023,0.672,0.9935
+post_sample,0.002,Debt Issuance,4,0,0,0.9631,0.9492,0.9398,0.9995
+post_sample,0.002,Investment,4,0,0,0.9626,0.9723,0.9631,0.9199
+post_sample,0.002,Low Leverage,4,0,0,0.9941,0.9999,1.0,0.9995
+post_sample,0.002,Low Risk,4,0,0,0.8992,0.8883,0.9145,0.8033
+post_sample,0.002,Momentum,4,0,0,0.0457,0.1477,0.378,0.3423
+post_sample,0.002,Profit Growth,4,0,0,0.0162,0.7084,0.9831,0.9997
+post_sample,0.002,Profitability,4,0,0,0.824,0.8844,0.8064,0.96
+post_sample,0.002,Quality,4,0,0,0.8801,0.8411,0.8727,0.9048
+post_sample,0.002,Seasonality,4,0,0,0.2201,1.0,1.0,1.0
+post_sample,0.002,Short-Term Reversal,4,0,0,0.8428,0.8102,0.9943,0.9906
+post_sample,0.002,Size,4,0,0,0.2515,0.8717,0.8806,0.8387
+post_sample,0.002,Value,4,0,0,0.1195,0.156,0.1581,0.303

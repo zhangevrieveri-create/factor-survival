@@ -1,0 +1,55 @@
+{
+ "info": {
+  "N": 40,
+  "n": 600,
+  "windows": "start uniform on 0-60, length uniform on 375-600",
+  "AR": 0.1,
+  "cross_section": "three common factors, loadings N(0, 0.45^2) (redrawn every replication, common-factor variance share capped at 0.85), rest idiosyncratic",
+  "distribution": "normal"
+ },
+ "reps": 500,
+ "B": 2000,
+ "ell": 12,
+ "tag": "synth600",
+ "rates": {
+  "V1": {
+   "Holm": 0.068,
+   "Simes": 0.074,
+   "BMEQ": 0.048
+  },
+  "V2": {
+   "Holm": 0.074,
+   "Simes": 0.08,
+   "BMEQ": 0.078
+  },
+  "V3": {
+   "Holm": 0.082,
+   "Simes": 0.084,
+   "BMEQ": 0.086
+  },
+  "V4": {
+   "Holm": 0.048,
+   "Simes": 0.05,
+   "BMEQ": 0.042
+  }
+ },
+ "mc_se": 0.009746794344808964,
+ "sec_per_rep": {
+  "V1": 0.08224289989471435,
+  "V2": 0.07776715421676636,
+  "V3": 1.3049556727409364,
+  "V4": 0.1909244351387024
+ },
+ "mean_frac_p_le_0p05": {
+  "V1": 0.05569999999999997,
+  "V2": 0.056150000000000005,
+  "V3": 0.05285,
+  "V4": 0.049600000000000005
+ },
+ "mean_min_p": {
+  "V1": 0.028273504624915905,
+  "V2": 0.02782008995502252,
+  "V3": 0.029818090954522723,
+  "V4": 0.0322089519573643
+ }
+}

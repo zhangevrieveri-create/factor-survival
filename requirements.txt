@@ -1,0 +1,7 @@
+# Versions used to produce the results in the paper (Python 3.12.1). Other recent versions should work, but bit-for-bit agreement
+# of the simulation output is only guaranteed with these numerical libraries.
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+matplotlib==3.11.2
+openpyxl==3.1.5

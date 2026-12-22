@@ -1,0 +1,9 @@
+{
+ "period": "post_pub",
+ "alpha": 0.05,
+ "r": 2,
+ "factors_with_2plus_regions": 144,
+ "listed_ewc_t": 31,
+ "listed_z_from_tnu_p": 24,
+ "note": "M2 = partial conjunction r = 2 with regions treated as independent, BH 5% across factors; listed_z_from_tnu_p (24) uses the same convention as the simulations (Phi^-1(1-p))"
+}

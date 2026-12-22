@@ -1,0 +1,561 @@
+period,kappa,set_type,set,n_cells,n_set,simes,hommel,holm
+post_pub,0.0,all,all,559,559,11,4,6
+post_pub,0.0,unit,usa,559,144,0,0,0
+post_pub,0.0,unit,developed,559,144,1,0,1
+post_pub,0.0,unit,emerging,559,144,4,2,4
+post_pub,0.0,unit,frontier,559,127,1,0,1
+post_pub,0.0,theme,Accruals,559,23,0,0,0
+post_pub,0.0,theme,Debt Issuance,559,28,1,0,1
+post_pub,0.0,theme,Investment,559,84,0,0,0
+post_pub,0.0,theme,Low Leverage,559,41,0,0,0
+post_pub,0.0,theme,Low Risk,559,63,0,0,0
+post_pub,0.0,theme,Momentum,559,30,1,0,1
+post_pub,0.0,theme,Profit Growth,559,40,1,0,1
+post_pub,0.0,theme,Profitability,559,40,1,1,1
+post_pub,0.0,theme,Quality,559,64,0,0,0
+post_pub,0.0,theme,Seasonality,559,44,0,0,0
+post_pub,0.0,theme,Short-Term Reversal,559,15,0,0,0
+post_pub,0.0,theme,Size,559,19,0,0,0
+post_pub,0.0,theme,Value,559,68,2,0,2
+post_pub,0.0,theme_unit,Accruals|usa,559,6,0,0,0
+post_pub,0.0,theme_unit,Accruals|developed,559,6,0,0,0
+post_pub,0.0,theme_unit,Accruals|emerging,559,6,0,0,0
+post_pub,0.0,theme_unit,Accruals|frontier,559,5,0,0,0
+post_pub,0.0,theme_unit,Debt Issuance|usa,559,7,0,0,0
+post_pub,0.0,theme_unit,Debt Issuance|developed,559,7,1,0,1
+post_pub,0.0,theme_unit,Debt Issuance|emerging,559,7,0,0,0
+post_pub,0.0,theme_unit,Debt Issuance|frontier,559,7,0,0,0
+post_pub,0.0,theme_unit,Investment|usa,559,21,0,0,0
+post_pub,0.0,theme_unit,Investment|developed,559,21,0,0,0
+post_pub,0.0,theme_unit,Investment|emerging,559,21,0,0,0
+post_pub,0.0,theme_unit,Investment|frontier,559,21,0,0,0
+post_pub,0.0,theme_unit,Low Leverage|usa,559,11,0,0,0
+post_pub,0.0,theme_unit,Low Leverage|developed,559,11,0,0,0
+post_pub,0.0,theme_unit,Low Leverage|emerging,559,11,0,0,0
+post_pub,0.0,theme_unit,Low Leverage|frontier,559,8,0,0,0
+post_pub,0.0,theme_unit,Low Risk|usa,559,16,0,0,0
+post_pub,0.0,theme_unit,Low Risk|developed,559,16,0,0,0
+post_pub,0.0,theme_unit,Low Risk|emerging,559,16,0,0,0
+post_pub,0.0,theme_unit,Low Risk|frontier,559,15,0,0,0
+post_pub,0.0,theme_unit,Momentum|usa,559,8,0,0,0
+post_pub,0.0,theme_unit,Momentum|developed,559,8,0,0,0
+post_pub,0.0,theme_unit,Momentum|emerging,559,8,1,0,1
+post_pub,0.0,theme_unit,Momentum|frontier,559,6,0,0,0
+post_pub,0.0,theme_unit,Profit Growth|usa,559,10,0,0,0
+post_pub,0.0,theme_unit,Profit Growth|developed,559,10,0,0,0
+post_pub,0.0,theme_unit,Profit Growth|emerging,559,10,1,0,1
+post_pub,0.0,theme_unit,Profit Growth|frontier,559,10,0,0,0
+post_pub,0.0,theme_unit,Profitability|usa,559,10,0,0,0
+post_pub,0.0,theme_unit,Profitability|developed,559,10,0,0,0
+post_pub,0.0,theme_unit,Profitability|emerging,559,10,1,1,1
+post_pub,0.0,theme_unit,Profitability|frontier,559,10,0,0,0
+post_pub,0.0,theme_unit,Quality|usa,559,16,0,0,0
+post_pub,0.0,theme_unit,Quality|developed,559,16,0,0,0
+post_pub,0.0,theme_unit,Quality|emerging,559,16,0,0,0
+post_pub,0.0,theme_unit,Quality|frontier,559,16,0,0,0
+post_pub,0.0,theme_unit,Seasonality|usa,559,12,0,0,0
+post_pub,0.0,theme_unit,Seasonality|developed,559,12,0,0,0
+post_pub,0.0,theme_unit,Seasonality|emerging,559,12,0,0,0
+post_pub,0.0,theme_unit,Seasonality|frontier,559,8,0,0,0
+post_pub,0.0,theme_unit,Short-Term Reversal|usa,559,4,0,0,0
+post_pub,0.0,theme_unit,Short-Term Reversal|developed,559,4,0,0,0
+post_pub,0.0,theme_unit,Short-Term Reversal|emerging,559,4,0,0,0
+post_pub,0.0,theme_unit,Short-Term Reversal|frontier,559,3,0,0,0
+post_pub,0.0,theme_unit,Size|usa,559,5,0,0,0
+post_pub,0.0,theme_unit,Size|developed,559,5,0,0,0
+post_pub,0.0,theme_unit,Size|emerging,559,5,0,0,0
+post_pub,0.0,theme_unit,Size|frontier,559,4,0,0,0
+post_pub,0.0,theme_unit,Value|usa,559,18,0,0,0
+post_pub,0.0,theme_unit,Value|developed,559,18,0,0,0
+post_pub,0.0,theme_unit,Value|emerging,559,18,1,0,1
+post_pub,0.0,theme_unit,Value|frontier,559,14,1,0,1
+post_pub,0.0005,all,all,559,559,4,0,2
+post_pub,0.0005,unit,usa,559,144,0,0,0
+post_pub,0.0005,unit,developed,559,144,0,0,0
+post_pub,0.0005,unit,emerging,559,144,3,0,1
+post_pub,0.0005,unit,frontier,559,127,1,0,1
+post_pub,0.0005,theme,Accruals,559,23,0,0,0
+post_pub,0.0005,theme,Debt Issuance,559,28,0,0,0
+post_pub,0.0005,theme,Investment,559,84,0,0,0
+post_pub,0.0005,theme,Low Leverage,559,41,0,0,0
+post_pub,0.0005,theme,Low Risk,559,63,0,0,0
+post_pub,0.0005,theme,Momentum,559,30,0,0,0
+post_pub,0.0005,theme,Profit Growth,559,40,0,0,0
+post_pub,0.0005,theme,Profitability,559,40,1,0,1
+post_pub,0.0005,theme,Quality,559,64,0,0,0
+post_pub,0.0005,theme,Seasonality,559,44,0,0,0
+post_pub,0.0005,theme,Short-Term Reversal,559,15,0,0,0
+post_pub,0.0005,theme,Size,559,19,0,0,0
+post_pub,0.0005,theme,Value,559,68,1,0,1
+post_pub,0.0005,theme_unit,Accruals|usa,559,6,0,0,0
+post_pub,0.0005,theme_unit,Accruals|developed,559,6,0,0,0
+post_pub,0.0005,theme_unit,Accruals|emerging,559,6,0,0,0
+post_pub,0.0005,theme_unit,Accruals|frontier,559,5,0,0,0
+post_pub,0.0005,theme_unit,Debt Issuance|usa,559,7,0,0,0
+post_pub,0.0005,theme_unit,Debt Issuance|developed,559,7,0,0,0
+post_pub,0.0005,theme_unit,Debt Issuance|emerging,559,7,0,0,0
+post_pub,0.0005,theme_unit,Debt Issuance|frontier,559,7,0,0,0
+post_pub,0.0005,theme_unit,Investment|usa,559,21,0,0,0
+post_pub,0.0005,theme_unit,Investment|developed,559,21,0,0,0
+post_pub,0.0005,theme_unit,Investment|emerging,559,21,0,0,0
+post_pub,0.0005,theme_unit,Investment|frontier,559,21,0,0,0
+post_pub,0.0005,theme_unit,Low Leverage|usa,559,11,0,0,0
+post_pub,0.0005,theme_unit,Low Leverage|developed,559,11,0,0,0
+post_pub,0.0005,theme_unit,Low Leverage|emerging,559,11,0,0,0
+post_pub,0.0005,theme_unit,Low Leverage|frontier,559,8,0,0,0
+post_pub,0.0005,theme_unit,Low Risk|usa,559,16,0,0,0
+post_pub,0.0005,theme_unit,Low Risk|developed,559,16,0,0,0
+post_pub,0.0005,theme_unit,Low Risk|emerging,559,16,0,0,0
+post_pub,0.0005,theme_unit,Low Risk|frontier,559,15,0,0,0
+post_pub,0.0005,theme_unit,Momentum|usa,559,8,0,0,0
+post_pub,0.0005,theme_unit,Momentum|developed,559,8,0,0,0
+post_pub,0.0005,theme_unit,Momentum|emerging,559,8,0,0,0
+post_pub,0.0005,theme_unit,Momentum|frontier,559,6,0,0,0
+post_pub,0.0005,theme_unit,Profit Growth|usa,559,10,0,0,0
+post_pub,0.0005,theme_unit,Profit Growth|developed,559,10,0,0,0
+post_pub,0.0005,theme_unit,Profit Growth|emerging,559,10,0,0,0
+post_pub,0.0005,theme_unit,Profit Growth|frontier,559,10,0,0,0
+post_pub,0.0005,theme_unit,Profitability|usa,559,10,0,0,0
+post_pub,0.0005,theme_unit,Profitability|developed,559,10,0,0,0
+post_pub,0.0005,theme_unit,Profitability|emerging,559,10,1,0,1
+post_pub,0.0005,theme_unit,Profitability|frontier,559,10,0,0,0
+post_pub,0.0005,theme_unit,Quality|usa,559,16,0,0,0
+post_pub,0.0005,theme_unit,Quality|developed,559,16,0,0,0
+post_pub,0.0005,theme_unit,Quality|emerging,559,16,0,0,0
+post_pub,0.0005,theme_unit,Quality|frontier,559,16,0,0,0
+post_pub,0.0005,theme_unit,Seasonality|usa,559,12,0,0,0
+post_pub,0.0005,theme_unit,Seasonality|developed,559,12,0,0,0
+post_pub,0.0005,theme_unit,Seasonality|emerging,559,12,0,0,0
+post_pub,0.0005,theme_unit,Seasonality|frontier,559,8,0,0,0
+post_pub,0.0005,theme_unit,Short-Term Reversal|usa,559,4,0,0,0
+post_pub,0.0005,theme_unit,Short-Term Reversal|developed,559,4,0,0,0
+post_pub,0.0005,theme_unit,Short-Term Reversal|emerging,559,4,0,0,0
+post_pub,0.0005,theme_unit,Short-Term Reversal|frontier,559,3,0,0,0
+post_pub,0.0005,theme_unit,Size|usa,559,5,0,0,0
+post_pub,0.0005,theme_unit,Size|developed,559,5,0,0,0
+post_pub,0.0005,theme_unit,Size|emerging,559,5,0,0,0
+post_pub,0.0005,theme_unit,Size|frontier,559,4,0,0,0
+post_pub,0.0005,theme_unit,Value|usa,559,18,0,0,0
+post_pub,0.0005,theme_unit,Value|developed,559,18,0,0,0
+post_pub,0.0005,theme_unit,Value|emerging,559,18,0,0,0
+post_pub,0.0005,theme_unit,Value|frontier,559,14,1,0,1
+post_pub,0.001,all,all,559,559,1,0,0
+post_pub,0.001,unit,usa,559,144,0,0,0
+post_pub,0.001,unit,developed,559,144,0,0,0
+post_pub,0.001,unit,emerging,559,144,0,0,0
+post_pub,0.001,unit,frontier,559,127,0,0,0
+post_pub,0.001,theme,Accruals,559,23,0,0,0
+post_pub,0.001,theme,Debt Issuance,559,28,0,0,0
+post_pub,0.001,theme,Investment,559,84,0,0,0
+post_pub,0.001,theme,Low Leverage,559,41,0,0,0
+post_pub,0.001,theme,Low Risk,559,63,0,0,0
+post_pub,0.001,theme,Momentum,559,30,0,0,0
+post_pub,0.001,theme,Profit Growth,559,40,0,0,0
+post_pub,0.001,theme,Profitability,559,40,0,0,0
+post_pub,0.001,theme,Quality,559,64,0,0,0
+post_pub,0.001,theme,Seasonality,559,44,0,0,0
+post_pub,0.001,theme,Short-Term Reversal,559,15,0,0,0
+post_pub,0.001,theme,Size,559,19,0,0,0
+post_pub,0.001,theme,Value,559,68,0,0,0
+post_pub,0.001,theme_unit,Accruals|usa,559,6,0,0,0
+post_pub,0.001,theme_unit,Accruals|developed,559,6,0,0,0
+post_pub,0.001,theme_unit,Accruals|emerging,559,6,0,0,0
+post_pub,0.001,theme_unit,Accruals|frontier,559,5,0,0,0
+post_pub,0.001,theme_unit,Debt Issuance|usa,559,7,0,0,0
+post_pub,0.001,theme_unit,Debt Issuance|developed,559,7,0,0,0
+post_pub,0.001,theme_unit,Debt Issuance|emerging,559,7,0,0,0
+post_pub,0.001,theme_unit,Debt Issuance|frontier,559,7,0,0,0
+post_pub,0.001,theme_unit,Investment|usa,559,21,0,0,0
+post_pub,0.001,theme_unit,Investment|developed,559,21,0,0,0
+post_pub,0.001,theme_unit,Investment|emerging,559,21,0,0,0
+post_pub,0.001,theme_unit,Investment|frontier,559,21,0,0,0
+post_pub,0.001,theme_unit,Low Leverage|usa,559,11,0,0,0
+post_pub,0.001,theme_unit,Low Leverage|developed,559,11,0,0,0
+post_pub,0.001,theme_unit,Low Leverage|emerging,559,11,0,0,0
+post_pub,0.001,theme_unit,Low Leverage|frontier,559,8,0,0,0
+post_pub,0.001,theme_unit,Low Risk|usa,559,16,0,0,0
+post_pub,0.001,theme_unit,Low Risk|developed,559,16,0,0,0
+post_pub,0.001,theme_unit,Low Risk|emerging,559,16,0,0,0
+post_pub,0.001,theme_unit,Low Risk|frontier,559,15,0,0,0
+post_pub,0.001,theme_unit,Momentum|usa,559,8,0,0,0
+post_pub,0.001,theme_unit,Momentum|developed,559,8,0,0,0
+post_pub,0.001,theme_unit,Momentum|emerging,559,8,0,0,0
+post_pub,0.001,theme_unit,Momentum|frontier,559,6,0,0,0
+post_pub,0.001,theme_unit,Profit Growth|usa,559,10,0,0,0
+post_pub,0.001,theme_unit,Profit Growth|developed,559,10,0,0,0
+post_pub,0.001,theme_unit,Profit Growth|emerging,559,10,0,0,0
+post_pub,0.001,theme_unit,Profit Growth|frontier,559,10,0,0,0
+post_pub,0.001,theme_unit,Profitability|usa,559,10,0,0,0
+post_pub,0.001,theme_unit,Profitability|developed,559,10,0,0,0
+post_pub,0.001,theme_unit,Profitability|emerging,559,10,0,0,0
+post_pub,0.001,theme_unit,Profitability|frontier,559,10,0,0,0
+post_pub,0.001,theme_unit,Quality|usa,559,16,0,0,0
+post_pub,0.001,theme_unit,Quality|developed,559,16,0,0,0
+post_pub,0.001,theme_unit,Quality|emerging,559,16,0,0,0
+post_pub,0.001,theme_unit,Quality|frontier,559,16,0,0,0
+post_pub,0.001,theme_unit,Seasonality|usa,559,12,0,0,0
+post_pub,0.001,theme_unit,Seasonality|developed,559,12,0,0,0
+post_pub,0.001,theme_unit,Seasonality|emerging,559,12,0,0,0
+post_pub,0.001,theme_unit,Seasonality|frontier,559,8,0,0,0
+post_pub,0.001,theme_unit,Short-Term Reversal|usa,559,4,0,0,0
+post_pub,0.001,theme_unit,Short-Term Reversal|developed,559,4,0,0,0
+post_pub,0.001,theme_unit,Short-Term Reversal|emerging,559,4,0,0,0
+post_pub,0.001,theme_unit,Short-Term Reversal|frontier,559,3,0,0,0
+post_pub,0.001,theme_unit,Size|usa,559,5,0,0,0
+post_pub,0.001,theme_unit,Size|developed,559,5,0,0,0
+post_pub,0.001,theme_unit,Size|emerging,559,5,0,0,0
+post_pub,0.001,theme_unit,Size|frontier,559,4,0,0,0
+post_pub,0.001,theme_unit,Value|usa,559,18,0,0,0
+post_pub,0.001,theme_unit,Value|developed,559,18,0,0,0
+post_pub,0.001,theme_unit,Value|emerging,559,18,0,0,0
+post_pub,0.001,theme_unit,Value|frontier,559,14,0,0,0
+post_pub,0.002,all,all,559,559,0,0,0
+post_pub,0.002,unit,usa,559,144,0,0,0
+post_pub,0.002,unit,developed,559,144,0,0,0
+post_pub,0.002,unit,emerging,559,144,0,0,0
+post_pub,0.002,unit,frontier,559,127,0,0,0
+post_pub,0.002,theme,Accruals,559,23,0,0,0
+post_pub,0.002,theme,Debt Issuance,559,28,0,0,0
+post_pub,0.002,theme,Investment,559,84,0,0,0
+post_pub,0.002,theme,Low Leverage,559,41,0,0,0
+post_pub,0.002,theme,Low Risk,559,63,0,0,0
+post_pub,0.002,theme,Momentum,559,30,0,0,0
+post_pub,0.002,theme,Profit Growth,559,40,0,0,0
+post_pub,0.002,theme,Profitability,559,40,0,0,0
+post_pub,0.002,theme,Quality,559,64,0,0,0
+post_pub,0.002,theme,Seasonality,559,44,0,0,0
+post_pub,0.002,theme,Short-Term Reversal,559,15,0,0,0
+post_pub,0.002,theme,Size,559,19,0,0,0
+post_pub,0.002,theme,Value,559,68,0,0,0
+post_pub,0.002,theme_unit,Accruals|usa,559,6,0,0,0
+post_pub,0.002,theme_unit,Accruals|developed,559,6,0,0,0
+post_pub,0.002,theme_unit,Accruals|emerging,559,6,0,0,0
+post_pub,0.002,theme_unit,Accruals|frontier,559,5,0,0,0
+post_pub,0.002,theme_unit,Debt Issuance|usa,559,7,0,0,0
+post_pub,0.002,theme_unit,Debt Issuance|developed,559,7,0,0,0
+post_pub,0.002,theme_unit,Debt Issuance|emerging,559,7,0,0,0
+post_pub,0.002,theme_unit,Debt Issuance|frontier,559,7,0,0,0
+post_pub,0.002,theme_unit,Investment|usa,559,21,0,0,0
+post_pub,0.002,theme_unit,Investment|developed,559,21,0,0,0
+post_pub,0.002,theme_unit,Investment|emerging,559,21,0,0,0
+post_pub,0.002,theme_unit,Investment|frontier,559,21,0,0,0
+post_pub,0.002,theme_unit,Low Leverage|usa,559,11,0,0,0
+post_pub,0.002,theme_unit,Low Leverage|developed,559,11,0,0,0
+post_pub,0.002,theme_unit,Low Leverage|emerging,559,11,0,0,0
+post_pub,0.002,theme_unit,Low Leverage|frontier,559,8,0,0,0
+post_pub,0.002,theme_unit,Low Risk|usa,559,16,0,0,0
+post_pub,0.002,theme_unit,Low Risk|developed,559,16,0,0,0
+post_pub,0.002,theme_unit,Low Risk|emerging,559,16,0,0,0
+post_pub,0.002,theme_unit,Low Risk|frontier,559,15,0,0,0
+post_pub,0.002,theme_unit,Momentum|usa,559,8,0,0,0
+post_pub,0.002,theme_unit,Momentum|developed,559,8,0,0,0
+post_pub,0.002,theme_unit,Momentum|emerging,559,8,0,0,0
+post_pub,0.002,theme_unit,Momentum|frontier,559,6,0,0,0
+post_pub,0.002,theme_unit,Profit Growth|usa,559,10,0,0,0
+post_pub,0.002,theme_unit,Profit Growth|developed,559,10,0,0,0
+post_pub,0.002,theme_unit,Profit Growth|emerging,559,10,0,0,0
+post_pub,0.002,theme_unit,Profit Growth|frontier,559,10,0,0,0
+post_pub,0.002,theme_unit,Profitability|usa,559,10,0,0,0
+post_pub,0.002,theme_unit,Profitability|developed,559,10,0,0,0
+post_pub,0.002,theme_unit,Profitability|emerging,559,10,0,0,0
+post_pub,0.002,theme_unit,Profitability|frontier,559,10,0,0,0
+post_pub,0.002,theme_unit,Quality|usa,559,16,0,0,0
+post_pub,0.002,theme_unit,Quality|developed,559,16,0,0,0
+post_pub,0.002,theme_unit,Quality|emerging,559,16,0,0,0
+post_pub,0.002,theme_unit,Quality|frontier,559,16,0,0,0
+post_pub,0.002,theme_unit,Seasonality|usa,559,12,0,0,0
+post_pub,0.002,theme_unit,Seasonality|developed,559,12,0,0,0
+post_pub,0.002,theme_unit,Seasonality|emerging,559,12,0,0,0
+post_pub,0.002,theme_unit,Seasonality|frontier,559,8,0,0,0
+post_pub,0.002,theme_unit,Short-Term Reversal|usa,559,4,0,0,0
+post_pub,0.002,theme_unit,Short-Term Reversal|developed,559,4,0,0,0
+post_pub,0.002,theme_unit,Short-Term Reversal|emerging,559,4,0,0,0
+post_pub,0.002,theme_unit,Short-Term Reversal|frontier,559,3,0,0,0
+post_pub,0.002,theme_unit,Size|usa,559,5,0,0,0
+post_pub,0.002,theme_unit,Size|developed,559,5,0,0,0
+post_pub,0.002,theme_unit,Size|emerging,559,5,0,0,0
+post_pub,0.002,theme_unit,Size|frontier,559,4,0,0,0
+post_pub,0.002,theme_unit,Value|usa,559,18,0,0,0
+post_pub,0.002,theme_unit,Value|developed,559,18,0,0,0
+post_pub,0.002,theme_unit,Value|emerging,559,18,0,0,0
+post_pub,0.002,theme_unit,Value|frontier,559,14,0,0,0
+post_sample,0.0,all,all,594,594,22,5,11
+post_sample,0.0,unit,usa,594,153,0,0,0
+post_sample,0.0,unit,developed,594,153,5,0,5
+post_sample,0.0,unit,emerging,594,153,6,2,5
+post_sample,0.0,unit,frontier,594,135,1,0,1
+post_sample,0.0,theme,Accruals,594,23,2,0,2
+post_sample,0.0,theme,Debt Issuance,594,28,2,0,2
+post_sample,0.0,theme,Investment,594,88,0,0,0
+post_sample,0.0,theme,Low Leverage,594,41,0,0,0
+post_sample,0.0,theme,Low Risk,594,70,0,0,0
+post_sample,0.0,theme,Momentum,594,30,2,1,2
+post_sample,0.0,theme,Profit Growth,594,48,1,0,1
+post_sample,0.0,theme,Profitability,594,44,1,1,1
+post_sample,0.0,theme,Quality,594,68,0,0,0
+post_sample,0.0,theme,Seasonality,594,45,0,0,0
+post_sample,0.0,theme,Short-Term Reversal,594,22,0,0,0
+post_sample,0.0,theme,Size,594,19,0,0,0
+post_sample,0.0,theme,Value,594,68,3,0,3
+post_sample,0.0,theme_unit,Accruals|usa,594,6,0,0,0
+post_sample,0.0,theme_unit,Accruals|developed,594,6,2,0,2
+post_sample,0.0,theme_unit,Accruals|emerging,594,6,0,0,0
+post_sample,0.0,theme_unit,Accruals|frontier,594,5,0,0,0
+post_sample,0.0,theme_unit,Debt Issuance|usa,594,7,0,0,0
+post_sample,0.0,theme_unit,Debt Issuance|developed,594,7,2,0,2
+post_sample,0.0,theme_unit,Debt Issuance|emerging,594,7,0,0,0
+post_sample,0.0,theme_unit,Debt Issuance|frontier,594,7,0,0,0
+post_sample,0.0,theme_unit,Investment|usa,594,22,0,0,0
+post_sample,0.0,theme_unit,Investment|developed,594,22,0,0,0
+post_sample,0.0,theme_unit,Investment|emerging,594,22,0,0,0
+post_sample,0.0,theme_unit,Investment|frontier,594,22,0,0,0
+post_sample,0.0,theme_unit,Low Leverage|usa,594,11,0,0,0
+post_sample,0.0,theme_unit,Low Leverage|developed,594,11,0,0,0
+post_sample,0.0,theme_unit,Low Leverage|emerging,594,11,0,0,0
+post_sample,0.0,theme_unit,Low Leverage|frontier,594,8,0,0,0
+post_sample,0.0,theme_unit,Low Risk|usa,594,18,0,0,0
+post_sample,0.0,theme_unit,Low Risk|developed,594,18,0,0,0
+post_sample,0.0,theme_unit,Low Risk|emerging,594,18,0,0,0
+post_sample,0.0,theme_unit,Low Risk|frontier,594,16,0,0,0
+post_sample,0.0,theme_unit,Momentum|usa,594,8,0,0,0
+post_sample,0.0,theme_unit,Momentum|developed,594,8,1,0,1
+post_sample,0.0,theme_unit,Momentum|emerging,594,8,1,1,1
+post_sample,0.0,theme_unit,Momentum|frontier,594,6,0,0,0
+post_sample,0.0,theme_unit,Profit Growth|usa,594,12,0,0,0
+post_sample,0.0,theme_unit,Profit Growth|developed,594,12,0,0,0
+post_sample,0.0,theme_unit,Profit Growth|emerging,594,12,1,0,1
+post_sample,0.0,theme_unit,Profit Growth|frontier,594,12,0,0,0
+post_sample,0.0,theme_unit,Profitability|usa,594,11,0,0,0
+post_sample,0.0,theme_unit,Profitability|developed,594,11,0,0,0
+post_sample,0.0,theme_unit,Profitability|emerging,594,11,1,1,1
+post_sample,0.0,theme_unit,Profitability|frontier,594,11,0,0,0
+post_sample,0.0,theme_unit,Quality|usa,594,17,0,0,0
+post_sample,0.0,theme_unit,Quality|developed,594,17,0,0,0
+post_sample,0.0,theme_unit,Quality|emerging,594,17,0,0,0
+post_sample,0.0,theme_unit,Quality|frontier,594,17,0,0,0
+post_sample,0.0,theme_unit,Seasonality|usa,594,12,0,0,0
+post_sample,0.0,theme_unit,Seasonality|developed,594,12,0,0,0
+post_sample,0.0,theme_unit,Seasonality|emerging,594,12,0,0,0
+post_sample,0.0,theme_unit,Seasonality|frontier,594,9,0,0,0
+post_sample,0.0,theme_unit,Short-Term Reversal|usa,594,6,0,0,0
+post_sample,0.0,theme_unit,Short-Term Reversal|developed,594,6,0,0,0
+post_sample,0.0,theme_unit,Short-Term Reversal|emerging,594,6,0,0,0
+post_sample,0.0,theme_unit,Short-Term Reversal|frontier,594,4,0,0,0
+post_sample,0.0,theme_unit,Size|usa,594,5,0,0,0
+post_sample,0.0,theme_unit,Size|developed,594,5,0,0,0
+post_sample,0.0,theme_unit,Size|emerging,594,5,0,0,0
+post_sample,0.0,theme_unit,Size|frontier,594,4,0,0,0
+post_sample,0.0,theme_unit,Value|usa,594,18,0,0,0
+post_sample,0.0,theme_unit,Value|developed,594,18,0,0,0
+post_sample,0.0,theme_unit,Value|emerging,594,18,2,0,2
+post_sample,0.0,theme_unit,Value|frontier,594,14,1,0,1
+post_sample,0.0005,all,all,594,594,7,1,3
+post_sample,0.0005,unit,usa,594,153,0,0,0
+post_sample,0.0005,unit,developed,594,153,0,0,0
+post_sample,0.0005,unit,emerging,594,153,3,1,2
+post_sample,0.0005,unit,frontier,594,135,1,0,1
+post_sample,0.0005,theme,Accruals,594,23,0,0,0
+post_sample,0.0005,theme,Debt Issuance,594,28,0,0,0
+post_sample,0.0005,theme,Investment,594,88,0,0,0
+post_sample,0.0005,theme,Low Leverage,594,41,0,0,0
+post_sample,0.0005,theme,Low Risk,594,70,0,0,0
+post_sample,0.0005,theme,Momentum,594,30,1,0,1
+post_sample,0.0005,theme,Profit Growth,594,48,0,0,0
+post_sample,0.0005,theme,Profitability,594,44,1,1,1
+post_sample,0.0005,theme,Quality,594,68,0,0,0
+post_sample,0.0005,theme,Seasonality,594,45,0,0,0
+post_sample,0.0005,theme,Short-Term Reversal,594,22,0,0,0
+post_sample,0.0005,theme,Size,594,19,0,0,0
+post_sample,0.0005,theme,Value,594,68,1,0,1
+post_sample,0.0005,theme_unit,Accruals|usa,594,6,0,0,0
+post_sample,0.0005,theme_unit,Accruals|developed,594,6,0,0,0
+post_sample,0.0005,theme_unit,Accruals|emerging,594,6,0,0,0
+post_sample,0.0005,theme_unit,Accruals|frontier,594,5,0,0,0
+post_sample,0.0005,theme_unit,Debt Issuance|usa,594,7,0,0,0
+post_sample,0.0005,theme_unit,Debt Issuance|developed,594,7,0,0,0
+post_sample,0.0005,theme_unit,Debt Issuance|emerging,594,7,0,0,0
+post_sample,0.0005,theme_unit,Debt Issuance|frontier,594,7,0,0,0
+post_sample,0.0005,theme_unit,Investment|usa,594,22,0,0,0
+post_sample,0.0005,theme_unit,Investment|developed,594,22,0,0,0
+post_sample,0.0005,theme_unit,Investment|emerging,594,22,0,0,0
+post_sample,0.0005,theme_unit,Investment|frontier,594,22,0,0,0
+post_sample,0.0005,theme_unit,Low Leverage|usa,594,11,0,0,0
+post_sample,0.0005,theme_unit,Low Leverage|developed,594,11,0,0,0
+post_sample,0.0005,theme_unit,Low Leverage|emerging,594,11,0,0,0
+post_sample,0.0005,theme_unit,Low Leverage|frontier,594,8,0,0,0
+post_sample,0.0005,theme_unit,Low Risk|usa,594,18,0,0,0
+post_sample,0.0005,theme_unit,Low Risk|developed,594,18,0,0,0
+post_sample,0.0005,theme_unit,Low Risk|emerging,594,18,0,0,0
+post_sample,0.0005,theme_unit,Low Risk|frontier,594,16,0,0,0
+post_sample,0.0005,theme_unit,Momentum|usa,594,8,0,0,0
+post_sample,0.0005,theme_unit,Momentum|developed,594,8,0,0,0
+post_sample,0.0005,theme_unit,Momentum|emerging,594,8,1,0,1
+post_sample,0.0005,theme_unit,Momentum|frontier,594,6,0,0,0
+post_sample,0.0005,theme_unit,Profit Growth|usa,594,12,0,0,0
+post_sample,0.0005,theme_unit,Profit Growth|developed,594,12,0,0,0
+post_sample,0.0005,theme_unit,Profit Growth|emerging,594,12,0,0,0
+post_sample,0.0005,theme_unit,Profit Growth|frontier,594,12,0,0,0
+post_sample,0.0005,theme_unit,Profitability|usa,594,11,0,0,0
+post_sample,0.0005,theme_unit,Profitability|developed,594,11,0,0,0
+post_sample,0.0005,theme_unit,Profitability|emerging,594,11,1,1,1
+post_sample,0.0005,theme_unit,Profitability|frontier,594,11,0,0,0
+post_sample,0.0005,theme_unit,Quality|usa,594,17,0,0,0
+post_sample,0.0005,theme_unit,Quality|developed,594,17,0,0,0
+post_sample,0.0005,theme_unit,Quality|emerging,594,17,0,0,0
+post_sample,0.0005,theme_unit,Quality|frontier,594,17,0,0,0
+post_sample,0.0005,theme_unit,Seasonality|usa,594,12,0,0,0
+post_sample,0.0005,theme_unit,Seasonality|developed,594,12,0,0,0
+post_sample,0.0005,theme_unit,Seasonality|emerging,594,12,0,0,0
+post_sample,0.0005,theme_unit,Seasonality|frontier,594,9,0,0,0
+post_sample,0.0005,theme_unit,Short-Term Reversal|usa,594,6,0,0,0
+post_sample,0.0005,theme_unit,Short-Term Reversal|developed,594,6,0,0,0
+post_sample,0.0005,theme_unit,Short-Term Reversal|emerging,594,6,0,0,0
+post_sample,0.0005,theme_unit,Short-Term Reversal|frontier,594,4,0,0,0
+post_sample,0.0005,theme_unit,Size|usa,594,5,0,0,0
+post_sample,0.0005,theme_unit,Size|developed,594,5,0,0,0
+post_sample,0.0005,theme_unit,Size|emerging,594,5,0,0,0
+post_sample,0.0005,theme_unit,Size|frontier,594,4,0,0,0
+post_sample,0.0005,theme_unit,Value|usa,594,18,0,0,0
+post_sample,0.0005,theme_unit,Value|developed,594,18,0,0,0
+post_sample,0.0005,theme_unit,Value|emerging,594,18,0,0,0
+post_sample,0.0005,theme_unit,Value|frontier,594,14,1,0,1
+post_sample,0.001,all,all,594,594,2,0,1
+post_sample,0.001,unit,usa,594,153,0,0,0
+post_sample,0.001,unit,developed,594,153,0,0,0
+post_sample,0.001,unit,emerging,594,153,1,0,1
+post_sample,0.001,unit,frontier,594,135,0,0,0
+post_sample,0.001,theme,Accruals,594,23,0,0,0
+post_sample,0.001,theme,Debt Issuance,594,28,0,0,0
+post_sample,0.001,theme,Investment,594,88,0,0,0
+post_sample,0.001,theme,Low Leverage,594,41,0,0,0
+post_sample,0.001,theme,Low Risk,594,70,0,0,0
+post_sample,0.001,theme,Momentum,594,30,0,0,0
+post_sample,0.001,theme,Profit Growth,594,48,0,0,0
+post_sample,0.001,theme,Profitability,594,44,1,0,1
+post_sample,0.001,theme,Quality,594,68,0,0,0
+post_sample,0.001,theme,Seasonality,594,45,0,0,0
+post_sample,0.001,theme,Short-Term Reversal,594,22,0,0,0
+post_sample,0.001,theme,Size,594,19,0,0,0
+post_sample,0.001,theme,Value,594,68,0,0,0
+post_sample,0.001,theme_unit,Accruals|usa,594,6,0,0,0
+post_sample,0.001,theme_unit,Accruals|developed,594,6,0,0,0
+post_sample,0.001,theme_unit,Accruals|emerging,594,6,0,0,0
+post_sample,0.001,theme_unit,Accruals|frontier,594,5,0,0,0
+post_sample,0.001,theme_unit,Debt Issuance|usa,594,7,0,0,0
+post_sample,0.001,theme_unit,Debt Issuance|developed,594,7,0,0,0
+post_sample,0.001,theme_unit,Debt Issuance|emerging,594,7,0,0,0
+post_sample,0.001,theme_unit,Debt Issuance|frontier,594,7,0,0,0
+post_sample,0.001,theme_unit,Investment|usa,594,22,0,0,0
+post_sample,0.001,theme_unit,Investment|developed,594,22,0,0,0
+post_sample,0.001,theme_unit,Investment|emerging,594,22,0,0,0
+post_sample,0.001,theme_unit,Investment|frontier,594,22,0,0,0
+post_sample,0.001,theme_unit,Low Leverage|usa,594,11,0,0,0
+post_sample,0.001,theme_unit,Low Leverage|developed,594,11,0,0,0
+post_sample,0.001,theme_unit,Low Leverage|emerging,594,11,0,0,0
+post_sample,0.001,theme_unit,Low Leverage|frontier,594,8,0,0,0
+post_sample,0.001,theme_unit,Low Risk|usa,594,18,0,0,0
+post_sample,0.001,theme_unit,Low Risk|developed,594,18,0,0,0
+post_sample,0.001,theme_unit,Low Risk|emerging,594,18,0,0,0
+post_sample,0.001,theme_unit,Low Risk|frontier,594,16,0,0,0
+post_sample,0.001,theme_unit,Momentum|usa,594,8,0,0,0
+post_sample,0.001,theme_unit,Momentum|developed,594,8,0,0,0
+post_sample,0.001,theme_unit,Momentum|emerging,594,8,0,0,0
+post_sample,0.001,theme_unit,Momentum|frontier,594,6,0,0,0
+post_sample,0.001,theme_unit,Profit Growth|usa,594,12,0,0,0
+post_sample,0.001,theme_unit,Profit Growth|developed,594,12,0,0,0
+post_sample,0.001,theme_unit,Profit Growth|emerging,594,12,0,0,0
+post_sample,0.001,theme_unit,Profit Growth|frontier,594,12,0,0,0
+post_sample,0.001,theme_unit,Profitability|usa,594,11,0,0,0
+post_sample,0.001,theme_unit,Profitability|developed,594,11,0,0,0
+post_sample,0.001,theme_unit,Profitability|emerging,594,11,1,0,1
+post_sample,0.001,theme_unit,Profitability|frontier,594,11,0,0,0
+post_sample,0.001,theme_unit,Quality|usa,594,17,0,0,0
+post_sample,0.001,theme_unit,Quality|developed,594,17,0,0,0
+post_sample,0.001,theme_unit,Quality|emerging,594,17,0,0,0
+post_sample,0.001,theme_unit,Quality|frontier,594,17,0,0,0
+post_sample,0.001,theme_unit,Seasonality|usa,594,12,0,0,0
+post_sample,0.001,theme_unit,Seasonality|developed,594,12,0,0,0
+post_sample,0.001,theme_unit,Seasonality|emerging,594,12,0,0,0
+post_sample,0.001,theme_unit,Seasonality|frontier,594,9,0,0,0
+post_sample,0.001,theme_unit,Short-Term Reversal|usa,594,6,0,0,0
+post_sample,0.001,theme_unit,Short-Term Reversal|developed,594,6,0,0,0
+post_sample,0.001,theme_unit,Short-Term Reversal|emerging,594,6,0,0,0
+post_sample,0.001,theme_unit,Short-Term Reversal|frontier,594,4,0,0,0
+post_sample,0.001,theme_unit,Size|usa,594,5,0,0,0
+post_sample,0.001,theme_unit,Size|developed,594,5,0,0,0
+post_sample,0.001,theme_unit,Size|emerging,594,5,0,0,0
+post_sample,0.001,theme_unit,Size|frontier,594,4,0,0,0
+post_sample,0.001,theme_unit,Value|usa,594,18,0,0,0
+post_sample,0.001,theme_unit,Value|developed,594,18,0,0,0
+post_sample,0.001,theme_unit,Value|emerging,594,18,0,0,0
+post_sample,0.001,theme_unit,Value|frontier,594,14,0,0,0
+post_sample,0.002,all,all,594,594,0,0,0
+post_sample,0.002,unit,usa,594,153,0,0,0
+post_sample,0.002,unit,developed,594,153,0,0,0
+post_sample,0.002,unit,emerging,594,153,0,0,0
+post_sample,0.002,unit,frontier,594,135,0,0,0
+post_sample,0.002,theme,Accruals,594,23,0,0,0
+post_sample,0.002,theme,Debt Issuance,594,28,0,0,0
+post_sample,0.002,theme,Investment,594,88,0,0,0
+post_sample,0.002,theme,Low Leverage,594,41,0,0,0
+post_sample,0.002,theme,Low Risk,594,70,0,0,0
+post_sample,0.002,theme,Momentum,594,30,0,0,0
+post_sample,0.002,theme,Profit Growth,594,48,0,0,0
+post_sample,0.002,theme,Profitability,594,44,0,0,0
+post_sample,0.002,theme,Quality,594,68,0,0,0
+post_sample,0.002,theme,Seasonality,594,45,0,0,0
+post_sample,0.002,theme,Short-Term Reversal,594,22,0,0,0
+post_sample,0.002,theme,Size,594,19,0,0,0
+post_sample,0.002,theme,Value,594,68,0,0,0
+post_sample,0.002,theme_unit,Accruals|usa,594,6,0,0,0
+post_sample,0.002,theme_unit,Accruals|developed,594,6,0,0,0
+post_sample,0.002,theme_unit,Accruals|emerging,594,6,0,0,0
+post_sample,0.002,theme_unit,Accruals|frontier,594,5,0,0,0
+post_sample,0.002,theme_unit,Debt Issuance|usa,594,7,0,0,0
+post_sample,0.002,theme_unit,Debt Issuance|developed,594,7,0,0,0
+post_sample,0.002,theme_unit,Debt Issuance|emerging,594,7,0,0,0
+post_sample,0.002,theme_unit,Debt Issuance|frontier,594,7,0,0,0
+post_sample,0.002,theme_unit,Investment|usa,594,22,0,0,0
+post_sample,0.002,theme_unit,Investment|developed,594,22,0,0,0
+post_sample,0.002,theme_unit,Investment|emerging,594,22,0,0,0
+post_sample,0.002,theme_unit,Investment|frontier,594,22,0,0,0
+post_sample,0.002,theme_unit,Low Leverage|usa,594,11,0,0,0
+post_sample,0.002,theme_unit,Low Leverage|developed,594,11,0,0,0
+post_sample,0.002,theme_unit,Low Leverage|emerging,594,11,0,0,0
+post_sample,0.002,theme_unit,Low Leverage|frontier,594,8,0,0,0
+post_sample,0.002,theme_unit,Low Risk|usa,594,18,0,0,0
+post_sample,0.002,theme_unit,Low Risk|developed,594,18,0,0,0
+post_sample,0.002,theme_unit,Low Risk|emerging,594,18,0,0,0
+post_sample,0.002,theme_unit,Low Risk|frontier,594,16,0,0,0
+post_sample,0.002,theme_unit,Momentum|usa,594,8,0,0,0
+post_sample,0.002,theme_unit,Momentum|developed,594,8,0,0,0
+post_sample,0.002,theme_unit,Momentum|emerging,594,8,0,0,0
+post_sample,0.002,theme_unit,Momentum|frontier,594,6,0,0,0
+post_sample,0.002,theme_unit,Profit Growth|usa,594,12,0,0,0
+post_sample,0.002,theme_unit,Profit Growth|developed,594,12,0,0,0
+post_sample,0.002,theme_unit,Profit Growth|emerging,594,12,0,0,0
+post_sample,0.002,theme_unit,Profit Growth|frontier,594,12,0,0,0
+post_sample,0.002,theme_unit,Profitability|usa,594,11,0,0,0
+post_sample,0.002,theme_unit,Profitability|developed,594,11,0,0,0
+post_sample,0.002,theme_unit,Profitability|emerging,594,11,0,0,0
+post_sample,0.002,theme_unit,Profitability|frontier,594,11,0,0,0
+post_sample,0.002,theme_unit,Quality|usa,594,17,0,0,0
+post_sample,0.002,theme_unit,Quality|developed,594,17,0,0,0
+post_sample,0.002,theme_unit,Quality|emerging,594,17,0,0,0
+post_sample,0.002,theme_unit,Quality|frontier,594,17,0,0,0
+post_sample,0.002,theme_unit,Seasonality|usa,594,12,0,0,0
+post_sample,0.002,theme_unit,Seasonality|developed,594,12,0,0,0
+post_sample,0.002,theme_unit,Seasonality|emerging,594,12,0,0,0
+post_sample,0.002,theme_unit,Seasonality|frontier,594,9,0,0,0
+post_sample,0.002,theme_unit,Short-Term Reversal|usa,594,6,0,0,0
+post_sample,0.002,theme_unit,Short-Term Reversal|developed,594,6,0,0,0
+post_sample,0.002,theme_unit,Short-Term Reversal|emerging,594,6,0,0,0
+post_sample,0.002,theme_unit,Short-Term Reversal|frontier,594,4,0,0,0
+post_sample,0.002,theme_unit,Size|usa,594,5,0,0,0
+post_sample,0.002,theme_unit,Size|developed,594,5,0,0,0
+post_sample,0.002,theme_unit,Size|emerging,594,5,0,0,0
+post_sample,0.002,theme_unit,Size|frontier,594,4,0,0,0
+post_sample,0.002,theme_unit,Value|usa,594,18,0,0,0
+post_sample,0.002,theme_unit,Value|developed,594,18,0,0,0
+post_sample,0.002,theme_unit,Value|emerging,594,18,0,0,0
+post_sample,0.002,theme_unit,Value|frontier,594,14,0,0,0

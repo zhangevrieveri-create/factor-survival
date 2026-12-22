@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.py[cod]
+logs/
+data/raw/
+data/extracted/
+data_pseudo/
+pseudo_run/
+.DS_Store

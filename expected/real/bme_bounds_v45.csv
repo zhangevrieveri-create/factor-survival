@@ -1,0 +1,2017 @@
+period,kappa,method,layer,r,set_type,set,bound
+post_pub,0.0,BMEQ_V5,cell,0,all,all,59
+post_pub,0.0,BMEQ_V5,cell,0,unit,u_usa,0
+post_pub,0.0,BMEQ_V5,cell,0,unit,u_developed,7
+post_pub,0.0,BMEQ_V5,cell,0,unit,u_emerging,4
+post_pub,0.0,BMEQ_V5,cell,0,unit,u_frontier,1
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Accruals,0
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Debt Issuance,1
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Investment,0
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Low Leverage,0
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Low Risk,0
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Momentum,1
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Profit Growth,1
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Profitability,1
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Quality,0
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Seasonality,0
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Size,0
+post_pub,0.0,BMEQ_V5,cell,0,theme,t_Value,2
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|developed,1
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Momentum|emerging,1
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|emerging,1
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profitability|emerging,1
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Size|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Size|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Value|usa,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Value|developed,0
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Value|emerging,1
+post_pub,0.0,BMEQ_V5,cell,0,theme_unit,tu_Value|frontier,1
+post_pub,0.0,BMEQ_V5,factor,1,all,all,21
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Accruals,0
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Debt Issuance,1
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Investment,0
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Low Leverage,0
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Low Risk,0
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Momentum,1
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Profit Growth,1
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Profitability,1
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Quality,0
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Seasonality,0
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Size,0
+post_pub,0.0,BMEQ_V5,factor,1,theme,t_Value,2
+post_pub,0.0,BMEQ_V5,factor,2,all,all,2
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Accruals,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Debt Issuance,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Investment,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Low Leverage,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Low Risk,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Momentum,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Profit Growth,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Profitability,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Quality,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Seasonality,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Size,0
+post_pub,0.0,BMEQ_V5,factor,2,theme,t_Value,0
+post_pub,0.0,BMEQ_V5,factor,3,all,all,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Accruals,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Debt Issuance,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Investment,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Low Leverage,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Low Risk,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Momentum,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Profit Growth,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Profitability,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Quality,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Seasonality,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Size,0
+post_pub,0.0,BMEQ_V5,factor,3,theme,t_Value,0
+post_pub,0.0,BMEQ_V5,factor,4,all,all,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Accruals,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Debt Issuance,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Investment,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Low Leverage,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Low Risk,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Momentum,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Profit Growth,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Profitability,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Quality,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Seasonality,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Size,0
+post_pub,0.0,BMEQ_V5,factor,4,theme,t_Value,0
+post_pub,0.0,BMEL_V5,cell,0,all,all,12
+post_pub,0.0,BMEL_V5,cell,0,unit,u_usa,0
+post_pub,0.0,BMEL_V5,cell,0,unit,u_developed,2
+post_pub,0.0,BMEL_V5,cell,0,unit,u_emerging,4
+post_pub,0.0,BMEL_V5,cell,0,unit,u_frontier,1
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Accruals,0
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Debt Issuance,1
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Investment,0
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Low Leverage,0
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Low Risk,0
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Momentum,1
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Profit Growth,1
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Profitability,1
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Quality,0
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Seasonality,0
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Size,0
+post_pub,0.0,BMEL_V5,cell,0,theme,t_Value,2
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|developed,1
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Momentum|emerging,1
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|emerging,1
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Profitability|emerging,1
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Size|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Size|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Value|usa,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Value|developed,0
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Value|emerging,1
+post_pub,0.0,BMEL_V5,cell,0,theme_unit,tu_Value|frontier,1
+post_pub,0.0,BMEL_V5,factor,1,all,all,9
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Accruals,0
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Debt Issuance,1
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Investment,0
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Low Leverage,0
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Low Risk,0
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Momentum,1
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Profit Growth,1
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Profitability,1
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Quality,0
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Seasonality,0
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Size,0
+post_pub,0.0,BMEL_V5,factor,1,theme,t_Value,2
+post_pub,0.0,BMEL_V5,factor,2,all,all,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Accruals,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Debt Issuance,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Investment,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Low Leverage,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Low Risk,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Momentum,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Profit Growth,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Profitability,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Quality,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Seasonality,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Size,0
+post_pub,0.0,BMEL_V5,factor,2,theme,t_Value,0
+post_pub,0.0,BMEL_V5,factor,3,all,all,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Accruals,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Debt Issuance,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Investment,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Low Leverage,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Low Risk,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Momentum,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Profit Growth,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Profitability,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Quality,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Seasonality,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Size,0
+post_pub,0.0,BMEL_V5,factor,3,theme,t_Value,0
+post_pub,0.0,BMEL_V5,factor,4,all,all,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Accruals,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Debt Issuance,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Investment,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Low Leverage,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Low Risk,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Momentum,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Profit Growth,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Profitability,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Quality,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Seasonality,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Short-Term Reversal,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Size,0
+post_pub,0.0,BMEL_V5,factor,4,theme,t_Value,0
+post_pub,0.0005,BMEQ_V5,cell,0,all,all,22
+post_pub,0.0005,BMEQ_V5,cell,0,unit,u_usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,unit,u_developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,unit,u_emerging,3
+post_pub,0.0005,BMEQ_V5,cell,0,unit,u_frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Accruals,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Investment,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Low Leverage,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Low Risk,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Momentum,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Profit Growth,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Profitability,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Quality,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Seasonality,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Size,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme,t_Value,1
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Momentum|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profitability|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Size|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Size|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Value|usa,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Value|developed,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_pub,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_pub,0.0005,BMEQ_V5,factor,1,all,all,9
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Accruals,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Investment,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Low Leverage,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Low Risk,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Momentum,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Profit Growth,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Profitability,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Quality,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Seasonality,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Size,0
+post_pub,0.0005,BMEQ_V5,factor,1,theme,t_Value,1
+post_pub,0.0005,BMEQ_V5,factor,2,all,all,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Accruals,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Investment,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Low Leverage,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Low Risk,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Momentum,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Profit Growth,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Profitability,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Quality,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Seasonality,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Size,0
+post_pub,0.0005,BMEQ_V5,factor,2,theme,t_Value,0
+post_pub,0.0005,BMEQ_V5,factor,3,all,all,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Accruals,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Investment,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Low Leverage,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Low Risk,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Momentum,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Profit Growth,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Profitability,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Quality,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Seasonality,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Size,0
+post_pub,0.0005,BMEQ_V5,factor,3,theme,t_Value,0
+post_pub,0.0005,BMEQ_V5,factor,4,all,all,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Accruals,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Investment,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Low Leverage,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Low Risk,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Momentum,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Profit Growth,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Profitability,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Quality,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Seasonality,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Size,0
+post_pub,0.0005,BMEQ_V5,factor,4,theme,t_Value,0
+post_pub,0.0005,BMEL_V5,cell,0,all,all,5
+post_pub,0.0005,BMEL_V5,cell,0,unit,u_usa,0
+post_pub,0.0005,BMEL_V5,cell,0,unit,u_developed,0
+post_pub,0.0005,BMEL_V5,cell,0,unit,u_emerging,3
+post_pub,0.0005,BMEL_V5,cell,0,unit,u_frontier,1
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Accruals,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Investment,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Low Leverage,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Low Risk,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Momentum,1
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Profit Growth,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Profitability,1
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Quality,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Seasonality,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Size,0
+post_pub,0.0005,BMEL_V5,cell,0,theme,t_Value,2
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Momentum|emerging,1
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profitability|emerging,1
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Size|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Size|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Value|usa,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Value|developed,0
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Value|emerging,1
+post_pub,0.0005,BMEL_V5,cell,0,theme_unit,tu_Value|frontier,1
+post_pub,0.0005,BMEL_V5,factor,1,all,all,5
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Accruals,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Investment,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Low Leverage,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Low Risk,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Momentum,1
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Profit Growth,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Profitability,1
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Quality,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Seasonality,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Size,0
+post_pub,0.0005,BMEL_V5,factor,1,theme,t_Value,2
+post_pub,0.0005,BMEL_V5,factor,2,all,all,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Accruals,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Investment,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Low Leverage,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Low Risk,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Momentum,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Profit Growth,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Profitability,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Quality,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Seasonality,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Size,0
+post_pub,0.0005,BMEL_V5,factor,2,theme,t_Value,0
+post_pub,0.0005,BMEL_V5,factor,3,all,all,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Accruals,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Investment,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Low Leverage,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Low Risk,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Momentum,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Profit Growth,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Profitability,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Quality,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Seasonality,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Size,0
+post_pub,0.0005,BMEL_V5,factor,3,theme,t_Value,0
+post_pub,0.0005,BMEL_V5,factor,4,all,all,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Accruals,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Debt Issuance,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Investment,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Low Leverage,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Low Risk,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Momentum,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Profit Growth,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Profitability,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Quality,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Seasonality,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Short-Term Reversal,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Size,0
+post_pub,0.0005,BMEL_V5,factor,4,theme,t_Value,0
+post_pub,0.001,BMEQ_V5,cell,0,all,all,2
+post_pub,0.001,BMEQ_V5,cell,0,unit,u_usa,0
+post_pub,0.001,BMEQ_V5,cell,0,unit,u_developed,0
+post_pub,0.001,BMEQ_V5,cell,0,unit,u_emerging,1
+post_pub,0.001,BMEQ_V5,cell,0,unit,u_frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Accruals,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Debt Issuance,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Investment,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Low Leverage,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Low Risk,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Momentum,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Profit Growth,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Profitability,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Quality,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Seasonality,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Size,0
+post_pub,0.001,BMEQ_V5,cell,0,theme,t_Value,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Momentum|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profitability|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Size|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Size|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Value|usa,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Value|developed,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_pub,0.001,BMEQ_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_pub,0.001,BMEQ_V5,factor,1,all,all,2
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Accruals,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Debt Issuance,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Investment,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Low Leverage,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Low Risk,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Momentum,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Profit Growth,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Profitability,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Quality,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Seasonality,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Size,0
+post_pub,0.001,BMEQ_V5,factor,1,theme,t_Value,0
+post_pub,0.001,BMEQ_V5,factor,2,all,all,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Accruals,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Debt Issuance,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Investment,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Low Leverage,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Low Risk,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Momentum,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Profit Growth,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Profitability,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Quality,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Seasonality,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Size,0
+post_pub,0.001,BMEQ_V5,factor,2,theme,t_Value,0
+post_pub,0.001,BMEQ_V5,factor,3,all,all,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Accruals,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Debt Issuance,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Investment,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Low Leverage,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Low Risk,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Momentum,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Profit Growth,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Profitability,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Quality,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Seasonality,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Size,0
+post_pub,0.001,BMEQ_V5,factor,3,theme,t_Value,0
+post_pub,0.001,BMEQ_V5,factor,4,all,all,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Accruals,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Debt Issuance,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Investment,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Low Leverage,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Low Risk,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Momentum,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Profit Growth,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Profitability,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Quality,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Seasonality,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Size,0
+post_pub,0.001,BMEQ_V5,factor,4,theme,t_Value,0
+post_pub,0.001,BMEL_V5,cell,0,all,all,1
+post_pub,0.001,BMEL_V5,cell,0,unit,u_usa,0
+post_pub,0.001,BMEL_V5,cell,0,unit,u_developed,0
+post_pub,0.001,BMEL_V5,cell,0,unit,u_emerging,0
+post_pub,0.001,BMEL_V5,cell,0,unit,u_frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Accruals,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Debt Issuance,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Investment,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Low Leverage,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Low Risk,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Momentum,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Profit Growth,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Profitability,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Quality,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Seasonality,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Size,0
+post_pub,0.001,BMEL_V5,cell,0,theme,t_Value,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Momentum|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Profitability|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Size|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Size|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Value|usa,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Value|developed,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_pub,0.001,BMEL_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_pub,0.001,BMEL_V5,factor,1,all,all,1
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Accruals,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Debt Issuance,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Investment,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Low Leverage,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Low Risk,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Momentum,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Profit Growth,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Profitability,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Quality,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Seasonality,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Size,0
+post_pub,0.001,BMEL_V5,factor,1,theme,t_Value,0
+post_pub,0.001,BMEL_V5,factor,2,all,all,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Accruals,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Debt Issuance,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Investment,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Low Leverage,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Low Risk,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Momentum,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Profit Growth,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Profitability,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Quality,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Seasonality,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Size,0
+post_pub,0.001,BMEL_V5,factor,2,theme,t_Value,0
+post_pub,0.001,BMEL_V5,factor,3,all,all,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Accruals,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Debt Issuance,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Investment,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Low Leverage,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Low Risk,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Momentum,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Profit Growth,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Profitability,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Quality,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Seasonality,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Size,0
+post_pub,0.001,BMEL_V5,factor,3,theme,t_Value,0
+post_pub,0.001,BMEL_V5,factor,4,all,all,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Accruals,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Debt Issuance,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Investment,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Low Leverage,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Low Risk,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Momentum,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Profit Growth,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Profitability,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Quality,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Seasonality,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Short-Term Reversal,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Size,0
+post_pub,0.001,BMEL_V5,factor,4,theme,t_Value,0
+post_pub,0.002,BMEQ_V5,cell,0,all,all,0
+post_pub,0.002,BMEQ_V5,cell,0,unit,u_usa,0
+post_pub,0.002,BMEQ_V5,cell,0,unit,u_developed,0
+post_pub,0.002,BMEQ_V5,cell,0,unit,u_emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,unit,u_frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Accruals,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Debt Issuance,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Investment,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Low Leverage,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Low Risk,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Momentum,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Profit Growth,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Profitability,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Quality,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Seasonality,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Size,0
+post_pub,0.002,BMEQ_V5,cell,0,theme,t_Value,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Momentum|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profitability|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Size|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Size|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Value|usa,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Value|developed,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_pub,0.002,BMEQ_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_pub,0.002,BMEQ_V5,factor,1,all,all,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Accruals,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Debt Issuance,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Investment,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Low Leverage,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Low Risk,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Momentum,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Profit Growth,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Profitability,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Quality,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Seasonality,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Size,0
+post_pub,0.002,BMEQ_V5,factor,1,theme,t_Value,0
+post_pub,0.002,BMEQ_V5,factor,2,all,all,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Accruals,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Debt Issuance,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Investment,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Low Leverage,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Low Risk,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Momentum,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Profit Growth,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Profitability,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Quality,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Seasonality,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Size,0
+post_pub,0.002,BMEQ_V5,factor,2,theme,t_Value,0
+post_pub,0.002,BMEQ_V5,factor,3,all,all,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Accruals,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Debt Issuance,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Investment,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Low Leverage,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Low Risk,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Momentum,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Profit Growth,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Profitability,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Quality,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Seasonality,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Size,0
+post_pub,0.002,BMEQ_V5,factor,3,theme,t_Value,0
+post_pub,0.002,BMEQ_V5,factor,4,all,all,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Accruals,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Debt Issuance,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Investment,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Low Leverage,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Low Risk,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Momentum,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Profit Growth,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Profitability,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Quality,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Seasonality,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Size,0
+post_pub,0.002,BMEQ_V5,factor,4,theme,t_Value,0
+post_pub,0.002,BMEL_V5,cell,0,all,all,0
+post_pub,0.002,BMEL_V5,cell,0,unit,u_usa,0
+post_pub,0.002,BMEL_V5,cell,0,unit,u_developed,0
+post_pub,0.002,BMEL_V5,cell,0,unit,u_emerging,0
+post_pub,0.002,BMEL_V5,cell,0,unit,u_frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Accruals,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Debt Issuance,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Investment,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Low Leverage,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Low Risk,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Momentum,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Profit Growth,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Profitability,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Quality,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Seasonality,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Size,0
+post_pub,0.002,BMEL_V5,cell,0,theme,t_Value,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Momentum|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Profitability|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Size|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Size|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Value|usa,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Value|developed,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_pub,0.002,BMEL_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_pub,0.002,BMEL_V5,factor,1,all,all,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Accruals,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Debt Issuance,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Investment,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Low Leverage,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Low Risk,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Momentum,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Profit Growth,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Profitability,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Quality,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Seasonality,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Size,0
+post_pub,0.002,BMEL_V5,factor,1,theme,t_Value,0
+post_pub,0.002,BMEL_V5,factor,2,all,all,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Accruals,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Debt Issuance,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Investment,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Low Leverage,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Low Risk,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Momentum,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Profit Growth,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Profitability,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Quality,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Seasonality,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Size,0
+post_pub,0.002,BMEL_V5,factor,2,theme,t_Value,0
+post_pub,0.002,BMEL_V5,factor,3,all,all,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Accruals,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Debt Issuance,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Investment,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Low Leverage,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Low Risk,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Momentum,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Profit Growth,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Profitability,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Quality,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Seasonality,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Size,0
+post_pub,0.002,BMEL_V5,factor,3,theme,t_Value,0
+post_pub,0.002,BMEL_V5,factor,4,all,all,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Accruals,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Debt Issuance,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Investment,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Low Leverage,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Low Risk,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Momentum,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Profit Growth,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Profitability,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Quality,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Seasonality,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Short-Term Reversal,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Size,0
+post_pub,0.002,BMEL_V5,factor,4,theme,t_Value,0
+post_sample,0.0,BMEQ_V5,cell,0,all,all,95
+post_sample,0.0,BMEQ_V5,cell,0,unit,u_usa,0
+post_sample,0.0,BMEQ_V5,cell,0,unit,u_developed,13
+post_sample,0.0,BMEQ_V5,cell,0,unit,u_emerging,10
+post_sample,0.0,BMEQ_V5,cell,0,unit,u_frontier,1
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Accruals,1
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Debt Issuance,1
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Investment,0
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Low Leverage,0
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Low Risk,0
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Momentum,2
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Profit Growth,1
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Profitability,1
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Quality,0
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Seasonality,0
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Size,0
+post_sample,0.0,BMEQ_V5,cell,0,theme,t_Value,5
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Accruals|developed,1
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|developed,1
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Momentum|developed,1
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Momentum|emerging,1
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|emerging,1
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profitability|emerging,1
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Size|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Size|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Value|usa,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Value|developed,0
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Value|emerging,2
+post_sample,0.0,BMEQ_V5,cell,0,theme_unit,tu_Value|frontier,1
+post_sample,0.0,BMEQ_V5,factor,1,all,all,35
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Accruals,1
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Debt Issuance,1
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Investment,0
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Low Leverage,0
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Low Risk,0
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Momentum,1
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Profit Growth,1
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Profitability,1
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Quality,0
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Seasonality,0
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Size,0
+post_sample,0.0,BMEQ_V5,factor,1,theme,t_Value,3
+post_sample,0.0,BMEQ_V5,factor,2,all,all,5
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Accruals,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Debt Issuance,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Investment,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Low Leverage,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Low Risk,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Momentum,1
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Profit Growth,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Profitability,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Quality,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Seasonality,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Size,0
+post_sample,0.0,BMEQ_V5,factor,2,theme,t_Value,0
+post_sample,0.0,BMEQ_V5,factor,3,all,all,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Accruals,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Debt Issuance,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Investment,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Low Leverage,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Low Risk,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Momentum,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Profit Growth,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Profitability,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Quality,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Seasonality,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Size,0
+post_sample,0.0,BMEQ_V5,factor,3,theme,t_Value,0
+post_sample,0.0,BMEQ_V5,factor,4,all,all,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Accruals,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Debt Issuance,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Investment,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Low Leverage,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Low Risk,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Momentum,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Profit Growth,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Profitability,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Quality,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Seasonality,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Size,0
+post_sample,0.0,BMEQ_V5,factor,4,theme,t_Value,0
+post_sample,0.0,BMEL_V5,cell,0,all,all,25
+post_sample,0.0,BMEL_V5,cell,0,unit,u_usa,0
+post_sample,0.0,BMEL_V5,cell,0,unit,u_developed,5
+post_sample,0.0,BMEL_V5,cell,0,unit,u_emerging,7
+post_sample,0.0,BMEL_V5,cell,0,unit,u_frontier,1
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Accruals,2
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Debt Issuance,2
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Investment,0
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Low Leverage,0
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Low Risk,0
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Momentum,2
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Profit Growth,1
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Profitability,1
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Quality,0
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Seasonality,0
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Size,0
+post_sample,0.0,BMEL_V5,cell,0,theme,t_Value,3
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Accruals|developed,2
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|developed,2
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Momentum|developed,1
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Momentum|emerging,1
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|emerging,1
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Profitability|emerging,1
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Size|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Size|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Value|usa,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Value|developed,0
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Value|emerging,2
+post_sample,0.0,BMEL_V5,cell,0,theme_unit,tu_Value|frontier,1
+post_sample,0.0,BMEL_V5,factor,1,all,all,17
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Accruals,2
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Debt Issuance,2
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Investment,0
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Low Leverage,0
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Low Risk,0
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Momentum,1
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Profit Growth,1
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Profitability,1
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Quality,0
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Seasonality,0
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Size,0
+post_sample,0.0,BMEL_V5,factor,1,theme,t_Value,2
+post_sample,0.0,BMEL_V5,factor,2,all,all,2
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Accruals,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Debt Issuance,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Investment,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Low Leverage,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Low Risk,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Momentum,1
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Profit Growth,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Profitability,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Quality,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Seasonality,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Size,0
+post_sample,0.0,BMEL_V5,factor,2,theme,t_Value,1
+post_sample,0.0,BMEL_V5,factor,3,all,all,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Accruals,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Debt Issuance,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Investment,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Low Leverage,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Low Risk,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Momentum,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Profit Growth,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Profitability,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Quality,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Seasonality,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Size,0
+post_sample,0.0,BMEL_V5,factor,3,theme,t_Value,0
+post_sample,0.0,BMEL_V5,factor,4,all,all,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Accruals,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Debt Issuance,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Investment,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Low Leverage,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Low Risk,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Momentum,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Profit Growth,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Profitability,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Quality,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Seasonality,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Short-Term Reversal,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Size,0
+post_sample,0.0,BMEL_V5,factor,4,theme,t_Value,0
+post_sample,0.0005,BMEQ_V5,cell,0,all,all,44
+post_sample,0.0005,BMEQ_V5,cell,0,unit,u_usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,unit,u_developed,2
+post_sample,0.0005,BMEQ_V5,cell,0,unit,u_emerging,4
+post_sample,0.0005,BMEQ_V5,cell,0,unit,u_frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Accruals,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Investment,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Low Leverage,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Low Risk,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Momentum,1
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Profit Growth,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Profitability,1
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Quality,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Seasonality,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Size,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme,t_Value,2
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Momentum|emerging,1
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profitability|emerging,1
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Size|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Size|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Value|usa,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Value|developed,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_sample,0.0005,BMEQ_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_sample,0.0005,BMEQ_V5,factor,1,all,all,16
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Accruals,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Investment,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Low Leverage,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Low Risk,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Momentum,1
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Profit Growth,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Profitability,1
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Quality,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Seasonality,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Size,0
+post_sample,0.0005,BMEQ_V5,factor,1,theme,t_Value,1
+post_sample,0.0005,BMEQ_V5,factor,2,all,all,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Accruals,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Investment,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Low Leverage,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Low Risk,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Momentum,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Profit Growth,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Profitability,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Quality,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Seasonality,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Size,0
+post_sample,0.0005,BMEQ_V5,factor,2,theme,t_Value,0
+post_sample,0.0005,BMEQ_V5,factor,3,all,all,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Accruals,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Investment,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Low Leverage,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Low Risk,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Momentum,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Profit Growth,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Profitability,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Quality,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Seasonality,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Size,0
+post_sample,0.0005,BMEQ_V5,factor,3,theme,t_Value,0
+post_sample,0.0005,BMEQ_V5,factor,4,all,all,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Accruals,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Investment,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Low Leverage,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Low Risk,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Momentum,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Profit Growth,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Profitability,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Quality,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Seasonality,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Size,0
+post_sample,0.0005,BMEQ_V5,factor,4,theme,t_Value,0
+post_sample,0.0005,BMEL_V5,cell,0,all,all,8
+post_sample,0.0005,BMEL_V5,cell,0,unit,u_usa,0
+post_sample,0.0005,BMEL_V5,cell,0,unit,u_developed,0
+post_sample,0.0005,BMEL_V5,cell,0,unit,u_emerging,3
+post_sample,0.0005,BMEL_V5,cell,0,unit,u_frontier,1
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Accruals,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Investment,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Low Leverage,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Low Risk,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Momentum,1
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Profit Growth,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Profitability,1
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Quality,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Seasonality,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Size,0
+post_sample,0.0005,BMEL_V5,cell,0,theme,t_Value,2
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Momentum|emerging,1
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profitability|emerging,1
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Size|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Size|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Value|usa,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Value|developed,0
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Value|emerging,1
+post_sample,0.0005,BMEL_V5,cell,0,theme_unit,tu_Value|frontier,1
+post_sample,0.0005,BMEL_V5,factor,1,all,all,6
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Accruals,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Investment,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Low Leverage,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Low Risk,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Momentum,1
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Profit Growth,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Profitability,1
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Quality,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Seasonality,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Size,0
+post_sample,0.0005,BMEL_V5,factor,1,theme,t_Value,2
+post_sample,0.0005,BMEL_V5,factor,2,all,all,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Accruals,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Investment,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Low Leverage,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Low Risk,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Momentum,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Profit Growth,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Profitability,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Quality,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Seasonality,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Size,0
+post_sample,0.0005,BMEL_V5,factor,2,theme,t_Value,0
+post_sample,0.0005,BMEL_V5,factor,3,all,all,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Accruals,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Investment,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Low Leverage,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Low Risk,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Momentum,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Profit Growth,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Profitability,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Quality,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Seasonality,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Size,0
+post_sample,0.0005,BMEL_V5,factor,3,theme,t_Value,0
+post_sample,0.0005,BMEL_V5,factor,4,all,all,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Accruals,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Debt Issuance,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Investment,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Low Leverage,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Low Risk,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Momentum,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Profit Growth,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Profitability,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Quality,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Seasonality,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Short-Term Reversal,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Size,0
+post_sample,0.0005,BMEL_V5,factor,4,theme,t_Value,0
+post_sample,0.001,BMEQ_V5,cell,0,all,all,6
+post_sample,0.001,BMEQ_V5,cell,0,unit,u_usa,0
+post_sample,0.001,BMEQ_V5,cell,0,unit,u_developed,0
+post_sample,0.001,BMEQ_V5,cell,0,unit,u_emerging,2
+post_sample,0.001,BMEQ_V5,cell,0,unit,u_frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Accruals,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Debt Issuance,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Investment,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Low Leverage,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Low Risk,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Momentum,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Profit Growth,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Profitability,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Quality,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Seasonality,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Size,0
+post_sample,0.001,BMEQ_V5,cell,0,theme,t_Value,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Momentum|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profitability|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Size|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Size|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Value|usa,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Value|developed,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_sample,0.001,BMEQ_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_sample,0.001,BMEQ_V5,factor,1,all,all,3
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Accruals,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Debt Issuance,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Investment,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Low Leverage,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Low Risk,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Momentum,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Profit Growth,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Profitability,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Quality,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Seasonality,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Size,0
+post_sample,0.001,BMEQ_V5,factor,1,theme,t_Value,0
+post_sample,0.001,BMEQ_V5,factor,2,all,all,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Accruals,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Debt Issuance,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Investment,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Low Leverage,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Low Risk,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Momentum,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Profit Growth,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Profitability,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Quality,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Seasonality,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Size,0
+post_sample,0.001,BMEQ_V5,factor,2,theme,t_Value,0
+post_sample,0.001,BMEQ_V5,factor,3,all,all,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Accruals,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Debt Issuance,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Investment,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Low Leverage,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Low Risk,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Momentum,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Profit Growth,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Profitability,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Quality,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Seasonality,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Size,0
+post_sample,0.001,BMEQ_V5,factor,3,theme,t_Value,0
+post_sample,0.001,BMEQ_V5,factor,4,all,all,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Accruals,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Debt Issuance,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Investment,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Low Leverage,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Low Risk,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Momentum,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Profit Growth,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Profitability,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Quality,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Seasonality,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Size,0
+post_sample,0.001,BMEQ_V5,factor,4,theme,t_Value,0
+post_sample,0.001,BMEL_V5,cell,0,all,all,2
+post_sample,0.001,BMEL_V5,cell,0,unit,u_usa,0
+post_sample,0.001,BMEL_V5,cell,0,unit,u_developed,0
+post_sample,0.001,BMEL_V5,cell,0,unit,u_emerging,2
+post_sample,0.001,BMEL_V5,cell,0,unit,u_frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Accruals,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Debt Issuance,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Investment,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Low Leverage,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Low Risk,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Momentum,1
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Profit Growth,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Profitability,1
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Quality,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Seasonality,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Size,0
+post_sample,0.001,BMEL_V5,cell,0,theme,t_Value,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Momentum|emerging,1
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Profitability|emerging,1
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Size|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Size|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Value|usa,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Value|developed,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_sample,0.001,BMEL_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_sample,0.001,BMEL_V5,factor,1,all,all,2
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Accruals,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Debt Issuance,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Investment,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Low Leverage,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Low Risk,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Momentum,1
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Profit Growth,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Profitability,1
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Quality,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Seasonality,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Size,0
+post_sample,0.001,BMEL_V5,factor,1,theme,t_Value,0
+post_sample,0.001,BMEL_V5,factor,2,all,all,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Accruals,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Debt Issuance,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Investment,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Low Leverage,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Low Risk,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Momentum,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Profit Growth,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Profitability,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Quality,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Seasonality,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Size,0
+post_sample,0.001,BMEL_V5,factor,2,theme,t_Value,0
+post_sample,0.001,BMEL_V5,factor,3,all,all,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Accruals,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Debt Issuance,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Investment,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Low Leverage,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Low Risk,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Momentum,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Profit Growth,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Profitability,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Quality,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Seasonality,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Size,0
+post_sample,0.001,BMEL_V5,factor,3,theme,t_Value,0
+post_sample,0.001,BMEL_V5,factor,4,all,all,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Accruals,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Debt Issuance,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Investment,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Low Leverage,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Low Risk,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Momentum,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Profit Growth,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Profitability,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Quality,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Seasonality,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Short-Term Reversal,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Size,0
+post_sample,0.001,BMEL_V5,factor,4,theme,t_Value,0
+post_sample,0.002,BMEQ_V5,cell,0,all,all,0
+post_sample,0.002,BMEQ_V5,cell,0,unit,u_usa,0
+post_sample,0.002,BMEQ_V5,cell,0,unit,u_developed,0
+post_sample,0.002,BMEQ_V5,cell,0,unit,u_emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,unit,u_frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Accruals,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Debt Issuance,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Investment,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Low Leverage,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Low Risk,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Momentum,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Profit Growth,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Profitability,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Quality,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Seasonality,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Size,0
+post_sample,0.002,BMEQ_V5,cell,0,theme,t_Value,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Momentum|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profitability|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Size|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Size|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Value|usa,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Value|developed,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_sample,0.002,BMEQ_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_sample,0.002,BMEQ_V5,factor,1,all,all,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Accruals,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Debt Issuance,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Investment,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Low Leverage,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Low Risk,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Momentum,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Profit Growth,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Profitability,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Quality,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Seasonality,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Size,0
+post_sample,0.002,BMEQ_V5,factor,1,theme,t_Value,0
+post_sample,0.002,BMEQ_V5,factor,2,all,all,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Accruals,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Debt Issuance,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Investment,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Low Leverage,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Low Risk,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Momentum,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Profit Growth,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Profitability,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Quality,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Seasonality,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Size,0
+post_sample,0.002,BMEQ_V5,factor,2,theme,t_Value,0
+post_sample,0.002,BMEQ_V5,factor,3,all,all,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Accruals,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Debt Issuance,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Investment,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Low Leverage,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Low Risk,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Momentum,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Profit Growth,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Profitability,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Quality,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Seasonality,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Size,0
+post_sample,0.002,BMEQ_V5,factor,3,theme,t_Value,0
+post_sample,0.002,BMEQ_V5,factor,4,all,all,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Accruals,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Debt Issuance,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Investment,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Low Leverage,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Low Risk,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Momentum,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Profit Growth,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Profitability,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Quality,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Seasonality,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Size,0
+post_sample,0.002,BMEQ_V5,factor,4,theme,t_Value,0
+post_sample,0.002,BMEL_V5,cell,0,all,all,0
+post_sample,0.002,BMEL_V5,cell,0,unit,u_usa,0
+post_sample,0.002,BMEL_V5,cell,0,unit,u_developed,0
+post_sample,0.002,BMEL_V5,cell,0,unit,u_emerging,0
+post_sample,0.002,BMEL_V5,cell,0,unit,u_frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Accruals,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Debt Issuance,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Investment,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Low Leverage,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Low Risk,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Momentum,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Profit Growth,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Profitability,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Quality,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Seasonality,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Size,0
+post_sample,0.002,BMEL_V5,cell,0,theme,t_Value,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Accruals|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Accruals|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Accruals|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Accruals|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Debt Issuance|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Investment|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Investment|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Investment|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Investment|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Leverage|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Risk|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Risk|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Risk|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Low Risk|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Momentum|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Momentum|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Momentum|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Momentum|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Profit Growth|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Profitability|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Profitability|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Profitability|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Profitability|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Quality|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Quality|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Quality|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Quality|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Seasonality|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Seasonality|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Seasonality|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Seasonality|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Short-Term Reversal|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Size|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Size|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Size|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Size|frontier,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Value|usa,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Value|developed,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Value|emerging,0
+post_sample,0.002,BMEL_V5,cell,0,theme_unit,tu_Value|frontier,0
+post_sample,0.002,BMEL_V5,factor,1,all,all,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Accruals,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Debt Issuance,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Investment,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Low Leverage,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Low Risk,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Momentum,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Profit Growth,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Profitability,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Quality,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Seasonality,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Size,0
+post_sample,0.002,BMEL_V5,factor,1,theme,t_Value,0
+post_sample,0.002,BMEL_V5,factor,2,all,all,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Accruals,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Debt Issuance,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Investment,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Low Leverage,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Low Risk,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Momentum,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Profit Growth,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Profitability,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Quality,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Seasonality,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Size,0
+post_sample,0.002,BMEL_V5,factor,2,theme,t_Value,0
+post_sample,0.002,BMEL_V5,factor,3,all,all,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Accruals,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Debt Issuance,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Investment,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Low Leverage,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Low Risk,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Momentum,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Profit Growth,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Profitability,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Quality,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Seasonality,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Size,0
+post_sample,0.002,BMEL_V5,factor,3,theme,t_Value,0
+post_sample,0.002,BMEL_V5,factor,4,all,all,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Accruals,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Debt Issuance,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Investment,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Low Leverage,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Low Risk,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Momentum,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Profit Growth,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Profitability,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Quality,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Seasonality,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Short-Term Reversal,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Size,0
+post_sample,0.002,BMEL_V5,factor,4,theme,t_Value,0

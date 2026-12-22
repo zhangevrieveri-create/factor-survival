@@ -1,0 +1,20 @@
+{
+ "reps": 1000,
+ "err": {
+  "floor_post": 0.07,
+  "holm_post": 0.07,
+  "simes_post": 0.074,
+  "floor_matched": 0.037,
+  "holm_matched": 0.032,
+  "simes_matched": 0.035
+ },
+ "mcse": {
+  "floor_post": 0.008068457101577725,
+  "holm_post": 0.008068457101577725,
+  "simes_post": 0.00827792244467173,
+  "floor_matched": 0.005969170796685248,
+  "holm_matched": 0.005565608681896348,
+  "simes_matched": 0.005811626278418116
+ },
+ "max_floor_post": 30
+}

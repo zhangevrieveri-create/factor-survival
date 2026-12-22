@@ -1,0 +1,18 @@
+\begin{table}[t]\centering\small
+\caption{Simulation designs. $\delta_c$ is the mean of cell $c$ in units of its standard error; $t^{\mathrm{obs}}_c$ is the observed post-publication $t$-statistic.}\label{tab:simdesign}
+\begin{tabular}{@{}lll@{}}\toprule
+Scenario & & Cell means \\ \midrule
+S0 & global null & $\delta_c=0$ for every cell \\
+S1 & like the data & $\delta_c=\max(0,\,0.8\,t^{\mathrm{obs}}_c-0.5)$ \\
+S2 & sparse strong & $\delta_c=3$ for a random 20\% of cells \\
+S3 & dense weak & $\delta_c=1$ for a random 60\% of cells \\
+S4 & with reversals & as S1, and $\delta_c=-1.5$ where $t^{\mathrm{obs}}_c<-1$ \\
+S5 & one per factor & $\delta_c=6$ in one random region of each factor \\
+S6 & one per theme & $\delta_c=4$ for all factors of a theme in one random region \\
+S7 & mixed breadth & $\delta_c=6$ in $k_j\in\{0,1,2,3\}$ random regions of each factor \\
+\midrule
+\multicolumn{3}{@{}p{0.92\linewidth}@{}}{\emph{$t$-statistic design.} $Z\sim N(\delta,R)$ with $R$ the correlation of the 559 post-publication cells estimated from the data (shrunk 5\% towards the identity); all eight scenarios; 1,000 replications; thresholds calibrated once from $R$ with 400,000 Gaussian draws.} \\
+\multicolumn{3}{@{}p{0.92\linewidth}@{}}{\emph{Resampled returns.} Demeaned monthly returns of the 559 cells resampled in blocks of 12 calendar months, each cell keeping its own window; the mean $\delta_c\,\widehat{\mathrm{se}}_c$ is added; scenarios S0, S1, S5, S6; 500 replications; 50,000 Gaussian draws per calibration.} \\
+\multicolumn{3}{@{}p{0.92\linewidth}@{}}{\emph{Settings of FLOOR}, here and in Section~\ref{sec:emp}: ranks $\mathcal K=\{5,6,8,10,12,15,20,25,30,40,50,60,80,100,120,150,200\}$, i.e.\ $k_0=5$; $\nu_c=\lfloor0.4\,T_c^{2/3}\rfloor$; bandwidth $\ell=12$ months; ridge $\rho=0.05$; $\alpha=0.05$; $T_{\min}=60$ months. In Section~\ref{sec:emp} the calibration uses $B_z=400{,}000$ draws.} \\
+\multicolumn{3}{@{}p{0.92\linewidth}@{}}{\emph{Small synthetic panels.} 40 cells (10 factors in 4 regions), three common factors, AR(1) coefficient 0.1, windows of 150--240 or 375--600 months; global null only.} \\
+\bottomrule\end{tabular}\end{table}
